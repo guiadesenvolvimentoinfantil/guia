@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Guia Completo Digital — +300 Atividades de Desenvolvimento Corporal e Coordenação</title>
+<meta name="description" content="Guia digital com mais de 300 atividades de desenvolvimento corporal e coordenação para crianças de 3 a 10 anos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F8F7; --card:#FFFFFF; --ink:#173B3A; --ink-soft:#4A6767;
+  --teal:#0E7C7B; --teal-dark:#0A5C5B; --coral:#FF6B57; --sun:#FFB930;
+  --green:#3FA66A; --sky:#3E8FC7; --grape:#8B6BC7;
+  --line:#E2ECEA; --shadow:0 4px 14px rgba(23,59,58,.08);
+  --r:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55}
+h1,h2,h3,.disp{font-family:'Baloo 2','Nunito',sans-serif;line-height:1.15}
+img{max-width:100%}
+button{font-family:inherit;border:none;cursor:pointer;background:none}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+
+/* ===== TOPO ===== */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(244,248,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-family:'Baloo 2';font-weight:800;font-size:1.05rem;color:var(--teal);display:flex;gap:8px;align-items:center}
+.btn-back{display:none;align-items:center;gap:6px;font-weight:800;color:var(--teal);font-size:.95rem;padding:8px 12px;border-radius:12px;background:#E4F1F0}
+.btn-back:active{transform:scale(.96)}
+body.in-app .btn-back{display:flex}
+
+/* ===== HERO ===== */
+.hero{padding:34px 0 10px;text-align:center}
+.badge-top{display:inline-block;background:#FFE9C2;color:#8A5B00;font-weight:800;font-size:.78rem;letter-spacing:.04em;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+.hero h1{font-size:1.9rem;font-weight:800;color:var(--ink)}
+.hero h1 span{color:var(--teal)}
+.hero p.sub{color:var(--ink-soft);margin:12px auto 0;max-width:34ch;font-weight:600}
+.count-pill{margin:18px auto 0;display:inline-flex;align-items:baseline;gap:8px;background:var(--teal);color:#fff;border-radius:16px;padding:10px 20px;box-shadow:var(--shadow)}
+.count-pill b{font-family:'Baloo 2';font-size:1.6rem;font-weight:800}
+.count-pill small{font-weight:700;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 6px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.8rem;font-weight:700;color:var(--ink-soft)}
+
+/* ===== BOTÕES DE FAIXA ETÁRIA ===== */
+.ages{padding:22px 0 8px}
+.sec-title{font-size:1.3rem;font-weight:800;margin-bottom:4px}
+.sec-sub{color:var(--ink-soft);font-size:.92rem;font-weight:600;margin-bottom:16px}
+.age-grid{display:grid;gap:12px}
+.age-btn{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);border:1px solid var(--line);text-align:left;transition:transform .12s}
+.age-btn:active{transform:scale(.97)}
+.age-ico{width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.7rem;flex-shrink:0}
+.age-info{flex:1}
+.age-info h3{font-size:1.15rem;font-weight:800}
+.age-info p{font-size:.82rem;color:var(--ink-soft);font-weight:700}
+.age-n{font-family:'Baloo 2';font-weight:800;font-size:.85rem;color:#fff;border-radius:999px;padding:4px 11px;flex-shrink:0}
+.age-arrow{color:var(--ink-soft);font-size:1.2rem;margin-left:2px}
+.c-coral{background:#FFE4DF;color:#C2371F}.b-coral{background:var(--coral)}
+.c-sun{background:#FFF0CE;color:#8A5B00}.b-sun{background:#E8A200}
+.c-green{background:#DDF2E5;color:#1E6B41}.b-green{background:var(--green)}
+.c-sky{background:#DFEEF9;color:#1F5E8C}.b-sky{background:var(--sky)}
+.c-grape{background:#ECE4F9;color:#5B3F94}.b-grape{background:var(--grape)}
+
+/* ===== SEÇÕES INFORMATIVAS ===== */
+section.block{padding:26px 0}
+.info-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+.info-card h3{font-size:1rem;font-weight:800;display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.info-card p{font-size:.9rem;color:var(--ink-soft);font-weight:600}
+.gold{background:linear-gradient(135deg,#FFF6E3,#FFEFD0);border:1px solid #F5DFA8}
+.tip-n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-family:'Baloo 2';font-weight:800;font-size:.85rem;align-items:center;justify-content:center;flex-shrink:0}
+
+/* ===== CONCLUSÃO ===== */
+.final{background:var(--teal);border-radius:22px;color:#fff;padding:28px 22px;text-align:center;margin:10px 0 30px}
+.final h2{font-size:1.5rem;font-weight:800;margin-bottom:10px}
+.final p{font-size:.93rem;opacity:.95;font-weight:600;margin-bottom:10px}
+.final blockquote{font-family:'Baloo 2';font-weight:600;font-size:1.02rem;background:rgba(255,255,255,.12);border-radius:14px;padding:14px;margin-top:14px}
+footer{padding:0 0 40px;text-align:center;color:var(--ink-soft);font-size:.78rem;font-weight:600}
+
+/* ===== TELA DA FAIXA (APP) ===== */
+#app{display:none}
+body.in-app #home{display:none}
+body.in-app #app{display:block}
+.app-hero{padding:20px 0 12px}
+.app-hero .tag{display:inline-block;color:#fff;font-weight:800;font-size:.78rem;border-radius:999px;padding:5px 13px;margin-bottom:10px}
+.app-hero h2{font-size:1.55rem;font-weight:800}
+.app-hero p{color:var(--ink-soft);font-weight:600;font-size:.9rem;margin-top:4px}
+
+.lvl-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 6px;position:sticky;top:56px;z-index:40;background:var(--bg);padding:8px 0}
+.lvl-tab{border-radius:14px;padding:10px 4px;font-weight:800;font-size:.82rem;background:var(--card);border:2px solid var(--line);color:var(--ink-soft);display:flex;flex-direction:column;gap:2px;align-items:center}
+.lvl-tab small{font-size:.68rem;font-weight:700;opacity:.75}
+.lvl-tab.on{border-color:var(--teal);background:#E4F1F0;color:var(--teal)}
+.lvl-tab:active{transform:scale(.97)}
+
+.cat-row{display:flex;gap:8px;overflow-x:auto;padding:8px 0 12px;scrollbar-width:none}
+.cat-row::-webkit-scrollbar{display:none}
+.cat-chip{flex-shrink:0;border-radius:999px;padding:8px 14px;font-weight:800;font-size:.8rem;background:var(--card);border:1.5px solid var(--line);color:var(--ink-soft);display:flex;gap:6px;align-items:center}
+.cat-chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.progress-line{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;font-weight:800;color:var(--ink-soft);margin:2px 0 12px}
+.progress-line b{color:var(--teal)}
+
+/* cards de atividade */
+.act{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden}
+.act-head{display:flex;align-items:center;gap:12px;width:100%;padding:14px;text-align:left}
+.act-head:active{background:#F6FAF9}
+.act-num{font-family:'Baloo 2';font-weight:800;font-size:.8rem;color:var(--ink-soft);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:4px 8px;flex-shrink:0}
+.act-tit{flex:1}
+.act-tit h4{font-size:1rem;font-weight:800;line-height:1.25}
+.act-meta{display:flex;gap:6px;margin-top:4px;flex-wrap:wrap}
+.mini{font-size:.68rem;font-weight:800;border-radius:999px;padding:3px 9px}
+.m-forca{background:#FFE4DF;color:#C2371F}
+.m-equilibrio{background:#ECE4F9;color:#5B3F94}
+.m-postura{background:#DFEEF9;color:#1F5E8C}
+.m-grossa{background:#DDF2E5;color:#1E6B41}
+.m-fina{background:#FFF0CE;color:#8A5B00}
+.act-chevron{color:var(--ink-soft);transition:transform .2s;flex-shrink:0}
+.act.open .act-chevron{transform:rotate(90deg)}
+.act-body{display:none;padding:0 14px 14px;border-top:1px dashed var(--line)}
+.act.open .act-body{display:block}
+.act-sec{margin-top:12px}
+.act-sec h5{font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--teal);margin-bottom:4px;display:flex;gap:6px;align-items:center}
+.act-sec p{font-size:.9rem;font-weight:600;color:var(--ink-soft)}
+.act-done{margin-top:14px;width:100%;border-radius:12px;padding:11px;font-weight:800;font-size:.88rem;background:#E4F1F0;color:var(--teal);display:flex;gap:8px;align-items:center;justify-content:center}
+.act.done .act-done{background:var(--teal);color:#fff}
+.act.done .act-num{background:var(--teal);color:#fff;border-color:var(--teal)}
+.empty{text-align:center;color:var(--ink-soft);font-weight:700;padding:30px 10px}
+.up-btn{position:fixed;right:16px;bottom:16px;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;font-size:1.1rem;box-shadow:0 6px 16px rgba(0,0,0,.2);display:none;align-items:center;justify-content:center;z-index:60}
+body.in-app .up-btn{display:flex}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">🤸 Guia Corpo &amp; Movimento</div>
+    <button class="btn-back" onclick="goHome()">← Início</button>
+  </div>
+</header>
+
+<!-- ============ HOME ============ -->
+<main id="home">
+  <div class="wrap">
+
+    <section class="hero">
+      <span class="badge-top">✨ SEU GUIA EXCLUSIVO</span>
+      <h1>Guia Completo de <span>Desenvolvimento Corporal</span> e Coordenação</h1>
+      <p class="sub">Atividades lúdicas e divertidas para fortalecer o corpo e a mente do seu filho — dos 3 aos 10 anos.</p>
+      <div class="count-pill"><b id="totalCount">300</b><small>atividades práticas</small></div>
+      <div class="chips">
+        <span class="chip">⏱️ 5–10 min por dia</span>
+        <span class="chip">🏠 Só itens de casa</span>
+        <span class="chip">📈 3 níveis de evolução</span>
+        <span class="chip">❤️ Feito com carinho</span>
+      </div>
+    </section>
+
+    <section class="ages" id="faixas">
+      <h2 class="sec-title">👶 Escolha a faixa etária</h2>
+      <p class="sec-sub">Toque no botão da idade do seu filho para ver todas as atividades 👇</p>
+      <div class="age-grid" id="ageGrid"></div>
+    </section>
+
+    <section class="block" id="como-usar">
+      <h2 class="sec-title">📖 Como usar este guia</h2>
+      <p class="sec-sub">Leia estas orientações antes de começar — elas fazem toda a diferença! 🌟</p>
+      <div class="info-card"><h3>📅 Frequência ideal</h3><p>Pratique <b>3 a 5 vezes por semana</b>. Consistência vale mais do que quantidade: poucos minutos todos os dias funcionam muito melhor do que uma hora só no fim de semana.</p></div>
+      <div class="info-card"><h3>⏱️ Tempo de cada sessão</h3><p>Cada atividade dura de <b>5 a 10 minutos</b>. Não force além do tempo indicado — o prazer é parte do aprendizado. Se quiser, combine 2 ou 3 atividades em uma sessão.</p></div>
+      <div class="info-card"><h3>📈 Progressão gradual</h3><p>Comece sempre pelo nível <b>Iniciante</b>, depois avance para Intermediário e Avançado. Cada etapa prepara os músculos e o cérebro da criança para o próximo desafio.</p></div>
+      <div class="info-card"><h3>🎯 Escolha a faixa certa</h3><p>Encontre a <b>faixa etária do seu filho</b> nos botões acima. Se ele tiver dificuldade, comece uma faixa abaixo — isso é normal e não significa atraso!</p></div>
+      <div class="info-card"><h3>💪 Alterne as categorias</h3><p>Use os filtros de <b>força, equilíbrio, postura e coordenação</b> para variar os estímulos ao longo da semana. O corpo se desenvolve melhor com desafios diferentes.</p></div>
+      <div class="info-card"><h3>🏆 Celebre cada conquista</h3><p>Depois de cada atividade, elogie de verdade: <b>“Você foi incrível hoje!”</b>. Marque a atividade como concluída — a criança adora ver o próprio progresso!</p></div>
+      <div class="info-card gold"><h3>💬 Dica de ouro</h3><p>Reserve um momento fixo do dia — depois do lanche ou antes do banho — e transforme esse tempo em um <b>ritual entre você e seu filho</b>. A previsibilidade dá segurança e aumenta o engajamento!</p></div>
+    </section>
+
+    <section class="block" id="dicas">
+      <h2 class="sec-title">💡 Dicas extras para os pais</h2>
+      <p class="sec-sub">Estratégias para tornar tudo mais leve no dia a dia 💛</p>
+      <div class="info-card"><h3><span class="tip-n">1</span> Se a criança resistir, não insista</h3><p>Resistência é normal nas primeiras semanas. Mude o horário, proponha um desafio (“consegue fazer em 5 minutos?”) ou faça junto. Sua participação é o maior incentivo.</p></div>
+      <div class="info-card"><h3><span class="tip-n">2</span> Use a competição saudável</h3><p>Crianças adoram superar a si mesmas. “Hoje você vai conseguir ir mais longe do que ontem!” funciona muito melhor do que competir com irmãos ou amigos.</p></div>
+      <div class="info-card"><h3><span class="tip-n">3</span> Reduza as distrações</h3><p>Televisão desligada, celular na gaveta. Esses minutos são sagrados: um ambiente sem distrações treina o foco — e isso se transfere para a escola.</p></div>
+      <div class="info-card"><h3><span class="tip-n">4</span> Não corrija o tempo todo</h3><p>Deixe a criança tentar, errar e descobrir. Interromper a todo momento quebra a concentração e diminui a autoestima. Oriente só quando necessário, com calma.</p></div>
+      <div class="info-card"><h3><span class="tip-n">5</span> Envolva toda a família</h3><p>Pai, avós, irmãos mais velhos — quanto mais gente participar das brincadeiras, mais divertido fica. E a criança sente que é apoiada por todos.</p></div>
+      <div class="info-card"><h3><span class="tip-n">6</span> Observe e comente os progressos</h3><p>“Semana passada você não conseguia, e hoje fez tudo direitinho!” Esse tipo de observação mostra que o esforço vale a pena e reforça o comportamento positivo.</p></div>
+      <div class="info-card"><h3><span class="tip-n">7</span> Tenha paciência com o seu ritmo também</h3><p>Haverá dias cansativos, em que nada vai sair como planejado. Tudo bem! Uma pausa não desfaz o progresso. O importante é voltar quando der — sem culpa.</p></div>
+      <div class="info-card"><h3><span class="tip-n">8</span> Conecte as atividades ao cotidiano</h3><p>Depois de praticar, aponte quando a habilidade aparece na vida real: “Olha, o mesmo equilíbrio da brincadeira você usou agora para subir a escada!”</p></div>
+    </section>
+
+    <section class="block">
+      <div class="final">
+        <h2>🌟 Você é incrível!</h2>
+        <p>O simples fato de você estar aqui já prova o quanto você ama o seu filho. Cada atividade feita juntos é um presente que dura para sempre — no corpo, no cérebro e na memória afetiva dele.</p>
+        <p>Não precisa ser perfeita. Não precisa fazer tudo certo. Você só precisa <b>aparecer, tentar e amar</b>.</p>
+        <blockquote>“Um corpo forte e coordenado é a base para uma mente confiante. E essa base começa em casa, com você.”</blockquote>
+        <p style="margin-top:14px">Com carinho, <b>Equipe Corpo &amp; Movimento</b> 💛</p>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Guia Completo de Desenvolvimento Corporal e Coordenação Infantil.<br>Todos os direitos reservados. Desenvolvido com 💛 para famílias que acreditam no potencial dos seus filhos.
+    </footer>
+
+  </div>
+</main>
+
+<!-- ============ TELA DA FAIXA ============ -->
+<main id="app">
+  <div class="wrap">
+    <section class="app-hero">
+      <span class="tag" id="appTag"></span>
+      <h2 id="appTitle"></h2>
+      <p id="appSub"></p>
+    </section>
+    <div class="lvl-tabs" id="lvlTabs"></div>
+    <div class="cat-row" id="catRow"></div>
+    <div class="progress-line"><span id="listCount"></span><span>✅ <b id="doneCount">0</b> concluídas</span></div>
+    <div id="actList"></div>
+    <div style="height:30px"></div>
+  </div>
+</main>
+
+<button class="up-btn" onclick="window.scrollTo({top:0})" aria-label="Voltar ao topo">↑</button>
+
+<script>
+const CATS={
+  forca:{n:"Força",e:"💪"},
+  equilibrio:{n:"Equilíbrio",e:"🤸"},
+  postura:{n:"Postura",e:"🧍"},
+  grossa:{n:"Coord. Grossa",e:"🏃"},
+  fina:{n:"Coord. Fina",e:"✋"}
+};
+const LVLS=[["ini","🟢 Iniciante","comece aqui"],["int","🟡 Intermediário","evoluindo"],["av","🔴 Avançado","desafio total"]];
+const AGES={
+  "3-4":{t:"3 a 4 anos",e:"🐣",sub:"Primeiros movimentos, muita brincadeira",cls:"coral"},
+  "4-5":{t:"4 a 5 anos",e:"🐥",sub:"Mais controle do corpo e das mãos",cls:"sun"},
+  "5-6":{t:"5 a 6 anos",e:"🌱",sub:"Preparando o corpo para a fase escolar",cls:"green"},
+  "7-8":{t:"7 a 8 anos",e:"🌿",sub:"Força, precisão e desafios maiores",cls:"sky"},
+  "9-10":{t:"9 a 10 anos",e:"🌟",sub:"Coordenação refinada e autonomia",cls:"grape"}
+};
+const DATA={};
+/* Cada atividade: [título, categoria, materiais, como fazer, benefício] */
+</script>
+<script>
+DATA["3-4"]={
+ini:[
+["Caminhada do Ursinho","forca","Nenhum material — só um espaço livre no chão","Peça para a criança apoiar mãos e pés no chão (bumbum para cima) e andar como um urso de um lado da sala ao outro. Faça sons de urso juntos para deixar divertido.","Fortalece braços, ombros e core, base para todos os movimentos futuros."],
+["Pular como Sapinho","grossa","Nenhum material","Agache com a criança e pulem juntos como sapos, dizendo “ribbit!” a cada salto. Comece com 5 pulos e aumente aos poucos.","Desenvolve força de pernas e coordenação de saltos."],
+["Ponte de Almofadas","equilibrio","4 a 6 almofadas ou travesseiros","Faça um caminho de almofadas no chão e peça para a criança atravessar pisando só nelas, sem cair na “lava”. Segure a mão dela nas primeiras vezes.","Trabalha equilíbrio em superfícies instáveis e planejamento dos passos."],
+["Estátua Musical","postura","Celular ou rádio com música","Coloque uma música animada e deixe a criança dançar livremente. Quando a música parar, ela vira estátua e fica bem paradinha até a música voltar.","Ensina controle do corpo, postura parada e atenção."],
+["Rasgar Papel Colorido","fina","Revistas velhas ou papéis coloridos","Deixe a criança rasgar papéis em pedaços grandes, depois em pedaços cada vez menores. Guardem os pedacinhos em um potinho no final.","Fortalece os dedinhos e a pinça, preparando a mão para o lápis."],
+["Andar na Linha","equilibrio","Fita crepe no chão","Cole uma linha reta de fita no chão e peça para a criança andar em cima dela, um pé na frente do outro, com os braços abertos como um avião.","Desenvolve equilíbrio dinâmico e consciência dos pés."],
+["Chute ao Gol de Almofada","grossa","1 bola leve e 2 almofadas","Monte um “gol” com duas almofadas e peça para a criança chutar a bola para dentro. Comece bem perto e vá afastando aos poucos.","Trabalha coordenação olho-pé e força de pernas."],
+["Empilhar Potes","fina","5 a 8 potes plásticos de cozinha","Peça para a criança empilhar os potes formando uma torre bem alta, depois derrubar e começar de novo. Conte os potes juntos.","Refina o controle das mãos, precisão e noção de tamanho."],
+["Avião Deitado","forca","Um tapete ou colchonete","Deite de barriga para baixo e levante braços e pernas do chão ao mesmo tempo, como um avião voando. Conte até 5 e descanse. Faça junto!","Fortalece as costas e melhora a postura de forma lúdica."],
+["Caminhar na Ponta dos Pés","postura","Nenhum material","Brinquem de “não acordar o gigante”: atravessem a sala na ponta dos pés, bem devagar e em silêncio. Depois voltem andando nos calcanhares.","Fortalece panturrilhas e pés, melhorando postura e equilíbrio."],
+["Guardar Pompons com a Pinça dos Dedos","fina","Algodão ou papel amassado em bolinhas + 1 pote","Espalhe as bolinhas na mesa e peça para a criança pegar uma por uma usando só o polegar e o indicador, guardando no pote.","Treina o movimento de pinça, essencial para escrever e abotoar."],
+["Corrida do Caranguejo","forca","Espaço livre","Sente no chão, apoie as mãos atrás do corpo, levante o bumbum e ande de lado como um caranguejo. Façam uma mini corrida juntos.","Fortalece braços, ombros e barriga de forma divertida."],
+["Boliche de Garrafas","grossa","3 a 6 garrafas PET vazias + 1 bola","Alinhe as garrafas e peça para a criança rolar a bola para derrubá-las. Comemorem cada garrafa que cair!","Desenvolve mira, coordenação olho-mão e controle de força."],
+["Abraçar o Joelho em Pé","equilibrio","Nenhum material","Em pé, peça para a criança levantar um joelho e abraçá-lo por 3 segundos, depois trocar a perna. Fique de frente para ela fazendo igual.","Primeiro passo do equilíbrio em um pé só."],
+["Massinha Espremida","fina","Massinha de modelar (ou massa caseira de farinha e água)","Deixe a criança apertar, esticar, enrolar cobrinhas e fazer bolinhas com a massinha. Peça formas específicas: “faz uma minhoca bem comprida!”","Fortalece toda a musculatura das mãos e dedos."],
+["Rolar como um Tronco","grossa","Tapete ou cama","Deite a criança com braços esticados acima da cabeça e peça para rolar de um lado ao outro do tapete como um tronco de árvore.","Trabalha consciência corporal e coordenação de corpo inteiro."],
+["Sentar e Levantar do Chão","forca","Nenhum material","Brinquem de “pipoca”: a criança senta no chão de pernas cruzadas e levanta sem usar as mãos (ajude no começo). Repitam 5 vezes.","Fortalece pernas e core, movimento fundamental do dia a dia."],
+["Pescaria de Tampinhas","fina","Bacia com água + tampinhas + 1 colher","Encha uma bacia com água, jogue tampinhas e peça para a criança “pescar” uma por uma com a colher, sem deixar cair.","Treina firmeza da mão, punho e concentração."],
+["Túnel de Cadeiras","grossa","2 a 4 cadeiras enfileiradas","Faça um túnel com as cadeiras e peça para a criança atravessar engatinhando por baixo, sem encostar nelas.","Fortalece o engatinhar cruzado, que organiza o cérebro e o corpo."],
+["Sopro de Algodão","postura","Bolinha de algodão + mesa","Sentados à mesa com a coluna retinha, façam uma corrida soprando a bolinha de algodão de um lado ao outro, sem usar as mãos.","Trabalha postura sentada, respiração e controle oral."],
+["Pegar Bolhas de Sabão","grossa","Bolinhas de sabão","Faça bolhas e peça para a criança estourar com um dedo só, depois só batendo palma, depois só com o pé.","Coordenação olho-mão, olho-pé e atenção visual."],
+["Banco do Silêncio","postura","1 banquinho ou cadeira","Brinquem de “rei/rainha”: a criança senta no “trono” com costas retas, pés no chão e mãos no colo, por 30 segundos. Aumentem o tempo aos poucos.","Cria consciência de postura sentada correta desde cedo."]
+],
+int:[
+["Ursinho Morro Acima","forca","Almofadas grandes ou colchão inclinado no sofá","Monte uma pequena rampa com o colchão apoiado no sofá e peça para a criança subir engatinhando como urso e descer rolando.","Aumenta a força de braços e pernas com desafio de inclinação."],
+["Pula-Pula de Fita","grossa","Fita crepe","Cole 5 linhas de fita paralelas no chão e peça para a criança pular sobre elas com os dois pés juntos, uma por vez, sem pisar nas fitas.","Desenvolve salto com os dois pés e noção de distância."],
+["Equilibrista com Saquinho","equilibrio","1 saquinho de feijão ou meia dobrada","Coloque o saquinho na cabeça da criança e peça para ela atravessar a sala sem deixar cair. Depois tente agachar e levantar com ele na cabeça.","Postura ereta, equilíbrio e controle fino do corpo todo."],
+["Pregadores no Pote","fina","6 a 10 pregadores de roupa + 1 pote ou lata","Peça para a criança abrir os pregadores e prendê-los na borda do pote, um por um, depois tirar todos.","Fortalece a pinça com resistência, preparando a mão para a escrita."],
+["Carrinho de Mão Mini","forca","Um adulto para ajudar","Segure as pernas da criança na altura das coxas enquanto ela anda com as mãos no chão por 2 a 3 metros. Descansem e repitam.","Força intensa de braços, ombros e core."],
+["Amarelinha de 3 Casas","grossa","Fita crepe ou giz","Desenhe 3 quadrados em linha e ensine a criança a pular de casa em casa com os dois pés, ir e voltar. Aumente para 5 casas quando ficar fácil.","Salto coordenado, ritmo e sequência de movimentos."],
+["Flamingo Apoiado","equilibrio","Uma parede ou cadeira de apoio","Com uma mão na parede, a criança levanta um pé e conta até 5 como um flamingo. Troque o pé. Quando ficar fácil, tire o apoio.","Equilíbrio unipodal, essencial para correr e chutar."],
+["Colar de Macarrão","fina","Macarrão furado (penne/rigatoni) + barbante com ponta enfiada em fita","Peça para a criança enfiar os macarrões no barbante formando um colar. No final, ela pode presentear alguém da família!","Coordenação bimanual e precisão olho-mão."],
+["Escalada de Sofá Controlada","forca","Sofá e almofadas no chão","Deixe a criança subir no sofá sozinha e descer devagarzinho de costas, controlando o corpo (com você por perto). Repita 5 vezes.","Força funcional e planejamento motor para subir e descer com segurança."],
+["Dança das Ordens","grossa","Música animada","Dance com a criança dando comandos que mudam: “agora pula!”, “agora gira!”, “agora bate palma!”. Troque o comando a cada 10 segundos.","Coordenação global, escuta ativa e mudança rápida de movimento."],
+["Caminho em Zigue-Zague","equilibrio","Fita crepe","Cole a fita no chão fazendo zigue-zague e peça para a criança andar exatamente em cima da linha, devagar, sem sair dela.","Equilíbrio dinâmico com mudança de direção."],
+["Torre de Copos","fina","10 copos plásticos","Ensine a criança a montar uma pirâmide de copos (base de 4, depois 3, 2 e 1). Depois derrubem e recomecem cronometrando.","Precisão de encaixe, paciência e controle da força das mãos."],
+["Ponte de Barriga pra Cima","forca","Tapete","Deitada de costas com os joelhos dobrados, a criança levanta o bumbum do chão formando uma ponte, e você passa um carrinho por baixo. Segure 5 segundos.","Fortalece glúteos, pernas e core, melhorando a postura."],
+["Chute Alternado","grossa","1 bola leve","Peça para a criança chutar a bola com o pé direito, buscar, e chutar com o esquerdo, alternando sempre. Faça gols de almofada valendo pontos.","Coordenação bilateral e uso dos dois lados do corpo."],
+["Pinça de Cereais","fina","Cereais tipo argola ou grãos grandes + 2 potinhos","A criança transfere os cereais de um pote ao outro usando só polegar e indicador. Cronometre e tentem bater o recorde.","Refinamento máximo da pinça fina nessa idade."],
+["Passos de Gigante e Formiga","postura","Nenhum material","Alternem: 5 passos de gigante (bem grandes, corpo esticado) e 10 passos de formiguinha (minúsculos, na ponta do pé). ","Controle postural, noção espacial e ajuste do movimento."],
+["Rolar a Bola Sentado","postura","1 bola média","Sentem no chão de frente um para o outro, pernas abertas, coluna reta, e rolem a bola de um para o outro sem curvar as costas.","Postura sentada ativa e coordenação olho-mão."],
+["Salto do Degrau","grossa","Último degrau da escada ou um caixote firme","Segurando sua mão, a criança sobe no degrau baixo e salta para o chão caindo com os dois pés juntos e joelhos dobradinhos.","Ensina a aterrissar com segurança, protegendo articulações."],
+["Abrir e Fechar Potes","fina","4 a 6 potes com tampa de rosca de tamanhos diferentes","Misture as tampas e peça para a criança encontrar a tampa certa de cada pote e rosquear até fechar.","Rotação de punho, força de mão e raciocínio."],
+["Estátua de Um Pé","equilibrio","Música","Dance com a criança; quando a música parar, a estátua agora tem que ficar em UM PÉ SÓ. Conte quanto tempo ela aguenta.","Equilíbrio estático com componente de atenção."]
+],
+av:[
+["Circuito do Explorador","grossa","Almofadas, cadeiras, fita crepe","Monte um circuito: pular 3 fitas, passar por baixo da cadeira, atravessar a ponte de almofadas e correr até o final. Cronometre cada volta!","Integra salto, rastejo, equilíbrio e corrida em sequência."],
+["Prancha do Super-Herói","forca","Tapete","A criança fica na posição de prancha (mãos e pés no chão, corpo reto como uma tábua) enquanto você conta até 10. Diga que é o “teste de super-herói”.","Força de core e ombros, base da boa postura."],
+["Andar pra Trás na Linha","equilibrio","Fita crepe","Na linha reta de fita, a criança agora atravessa andando de costas, devagarinho, sentindo a linha com os pés.","Equilíbrio avançado e consciência corporal sem apoio visual."],
+["Recorte de Franjas","fina","Tesoura sem ponta infantil + tiras de papel","Segure com ela no início: a criança faz cortes retos na borda do papel, criando “franjas”. Supervisione sempre.","Introduz a tesoura, um marco da coordenação fina."],
+["Salto do Sapo na Sequência","grossa","5 folhas de papel ou almofadas pequenas","Espalhe as “vitórias-régias” pelo chão e a criança deve pular de uma para outra na ordem, agachando como sapo em cada uma.","Salto com precisão de alvo e planejamento de trajeto."],
+["Flamingo Livre","equilibrio","Nenhum material","Sem apoio nenhum, a criança equilibra em um pé só contando até 8. Desafio extra: fazer isso com os braços cruzados.","Equilíbrio unipodal maduro para a idade."],
+["Escada de Mãos no Sofá","forca","Sofá","De pé de frente ao sofá, a criança apoia as mãos no assento e “anda” com os pés para trás até o corpo ficar inclinado, depois volta. 5 repetições.","Força de ombros e braços com controle."],
+["Traçar Caminhos","fina","Papel com linhas onduladas desenhadas + giz de cera","Desenhe caminhos (reto, ondulado, zigue-zague) e peça para a criança passar o giz por cima sem sair da estrada, de uma ponta à outra.","Pré-escrita: controle de traço e direção."],
+["Corrida de Obstáculos de Costas","grossa","3 almofadas","Espalhe as almofadas e peça para a criança desviar delas andando de costas, olhando por cima do ombro. Vá junto ao lado dela.","Noção espacial avançada e controle de deslocamento."],
+["Avião com Contagem Longa","postura","Tapete","Na posição de avião (barriga para baixo, braços e pernas levantados), a criança agora segura contando até 10, balançando os braços como asas.","Resistência da musculatura das costas."],
+["Pinça com Pregador Valendo Ponto","fina","Pregadores + bolinhas de algodão + 2 potes","A criança usa o pregador como “bico de passarinho” para transferir as bolinhas de um pote ao outro. Cada bolinha vale 1 ponto.","Força e precisão de pinça com ferramenta."],
+["Ponte Humana com Carrinho","forca","Carrinhos de brinquedo","Na ponte de bumbum levantado, a criança segura a posição enquanto você passa 5 carrinhos por baixo, um por um, sem a ponte cair.","Resistência de core e glúteos com desafio de tempo."],
+["Pega-Pega Congela em Um Pé","grossa","Espaço livre","Brinquem de pega-pega: quando você disser “congela!”, os dois param em um pé só até contar 3, e o jogo continua.","Combina corrida, parada brusca e equilíbrio."],
+["Empilhar de Olhos Fechados","fina","4 potes plásticos","Depois de treinar de olhos abertos, a criança tenta empilhar 3 ou 4 potes com os olhos fechados, sentindo com as mãos.","Percepção tátil e memória motora das mãos."],
+["Marcha do Soldado","postura","Música de marchinha","Marchem juntos pela casa levantando bem os joelhos, costas retas, braços balançando alternados. Batam continência no final!","Postura ereta em movimento e coordenação braço-perna."],
+["Salto com Giro de Meia-Volta","grossa","Espaço livre","A criança pula no lugar e gira meia-volta no ar, caindo de frente para o outro lado. Comece segurando as mãos dela.","Controle de corpo no ar e orientação espacial."],
+["Caranguejo com Bola na Barriga","forca","1 bola leve ou bichinho de pelúcia","Na posição de caranguejo, a criança equilibra a bola na barriga e anda 3 metros sem deixar cair.","Força de braços somada a controle e equilíbrio."],
+["Trilha dos Pés e Mãos","grossa","Papéis com desenhos de mãos e pés (ou recortes)","Espalhe os papéis no chão: onde tem pé, ela pisa; onde tem mão, ela apoia a mão. Monte sequências cada vez mais malucas.","Planejamento motor e leitura de comandos visuais."],
+["Massinha: Letras do Nome","fina","Massinha de modelar","Ajude a criança a fazer cobrinhas de massinha e montar a primeira letra do nome dela. Depois tentem o nome inteiro, uma letra por dia.","Coordenação fina com significado, preparando a alfabetização."],
+["Desfile de Equilíbrio Completo","equilibrio","Fita no chão + saquinho de feijão","O desafio final: atravessar a linha de fita com o saquinho na cabeça E parar no meio em um pé só por 3 segundos. Aplausos garantidos!","Integra tudo: equilíbrio estático, dinâmico e postura."]
+]};
+</script>
+<script>
+DATA["4-5"]={
+ini:[
+["Caminhada do Jacaré","forca","Espaço livre no chão","A criança se arrasta de barriga para baixo usando braços e pernas alternados, como um jacaré, de um lado ao outro da sala.","Fortalece corpo inteiro e organiza a coordenação cruzada."],
+["Pular Corda no Chão","grossa","1 corda ou cinto esticado no chão","Com a corda parada no chão, a criança pula de um lado para o outro, primeiro parada, depois avançando ao longo da corda.","Prepara o corpo para pular corda de verdade."],
+["Equilíbrio no Degrau","equilibrio","Meio-fio, degrau baixo ou tábua no chão","A criança anda sobre o degrau ou tábua colocando um pé exatamente na frente do outro, braços abertos.","Equilíbrio dinâmico em superfície elevada estreita."],
+["Alinhavo de Papelão","fina","Pedaço de papelão com furos + cadarço","Faça furos em volta de um papelão e a criança “costura” passando o cadarço por dentro e por fora dos furos.","Coordenação bimanual e precisão de encaixe."],
+["Sentar na Parede","forca","Uma parede lisa","A criança encosta as costas na parede e desliza até ficar “sentada no ar”, segurando 10 segundos. Diga que é a cadeira invisível!","Fortalece coxas e ensina alinhamento de coluna."],
+["Corrida de Ida e Volta","grossa","2 marcas no chão (fita ou chinelos)","Marque dois pontos a 5 metros. A criança corre, toca a marca, volta correndo e toca a outra. Faça 5 idas e voltas cronometradas.","Velocidade, frenagem e mudança de direção."],
+["Avião de Um Pé com Apoio","equilibrio","Cadeira de apoio","Segurando o encosto da cadeira, a criança inclina o tronco à frente e estica uma perna para trás, como um aviãozinho, por 5 segundos cada lado.","Equilíbrio com controle do tronco."],
+["Bolinhas de Papel no Alvo","fina","Folhas de papel usado + 1 balde","A criança amassa cada folha com UMA mão só até virar bolinha, e depois arremessa no balde a 2 passos de distância.","Força de mão e arremesso de precisão."],
+["Ponte com Marcha","forca","Tapete","Na ponte de bumbum levantado, a criança levanta um pé do chão, coloca de volta e levanta o outro, marchando sem derrubar o quadril.","Core e glúteos com estabilidade de pelve."],
+["Morto-Vivo","postura","Nenhum material","No “vivo”, todos ficam em pé bem esticados; no “morto”, agacham rapidinho. Acelere os comandos e tente confundir!","Reação rápida, agachamento e extensão postural."],
+["Transferir Água com Esponja","fina","2 bacias + 1 esponja","Uma bacia com água, outra vazia: a criança molha a esponja, espreme com as duas mãos na bacia vazia e repete até transferir toda a água.","Força de mãos e antebraços de forma sensorial."],
+["Saltos de Canguru","grossa","Fita marcando uma linha de partida","Da linha, a criança salta para frente com os dois pés juntos o mais longe que conseguir. Marque onde caiu e tente superar!","Potência de pernas e salto horizontal."],
+["Gato Espreguiçando","postura","Tapete","De quatro apoios, a criança arqueia as costas para cima como gato bravo e depois desce a barriga olhando para frente como gato feliz. 8 vezes.","Mobilidade de coluna e consciência postural."],
+["Pescaria com Pregador","fina","Pregador + objetos pequenos leves espalhados","Usando o pregador como vara de pescar-pinça, a criança “pesca” os objetos do chão e coloca num pote, sem usar a outra mão.","Pinça instrumental e paciência."],
+["Andar de Calcanhar","equilibrio","Espaço livre","Atravessem a sala andando só nos calcanhares, com os dedões apontando para cima e braços abertos.","Fortalece canela e tornozelo, refinando o equilíbrio."],
+["Passa-Bola por Cima e por Baixo","grossa","1 bola média","Em pé, um de costas para o outro: passe a bola por cima da cabeça e receba por baixo, entre as pernas, em circuito contínuo.","Coordenação global e giro de tronco."],
+["Contorno do Corpo","fina","Giz (no quintal) ou papel grande + lápis","Deite no papel/chão e contorne o corpo da criança; depois ela contorna o seu. Depois desenhem juntos os detalhes (olhos, roupa).","Percepção corporal e traço controlado."],
+["Escalador de Montanha Lento","forca","Tapete","Na posição de prancha, a criança traz um joelho de cada vez em direção ao peito, devagar, como se escalasse uma montanha deitada. 10 movimentos.","Core, ombros e coordenação alternada."],
+["Siga o Mestre do Corpo","postura","Nenhum material","Você faz poses (braço para cima, perna dobrada, tronco inclinado) e a criança imita como espelho. Depois troquem: ela cria, você imita.","Imitação motora e consciência de posição corporal."],
+["Chutes no Alvo da Parede","grossa","Bola leve + fita marcando um quadrado na parede","Marque um alvo baixo na parede e a criança chuta a bola tentando acertar dentro do quadrado, primeiro perto, depois mais longe.","Precisão de chute e controle de força."],
+["Roscas e Parafusos","fina","Garrafas PET com tampa (várias)","Corte só o gargalo de algumas garrafas (ou use potes) e a criança combina cada tampa ao seu gargalo, rosqueando e desrosqueando.","Rotação de punho e força dos dedos."],
+["Equilíbrio do Livro","postura","1 livro fino","Clássico e poderoso: a criança atravessa a sala com um livro na cabeça, coluna esticada. Se cair, volta ao início. Depois tente sentando e levantando de uma cadeira.","Alinhamento de cabeça, pescoço e coluna."]
+],
+int:[
+["Jacaré por Baixo da Ponte","forca","2 cadeiras com um cabo de vassoura entre elas","A criança atravessa rastejando como jacaré por baixo da “ponte” sem encostar no cabo. Abaixe o nível para aumentar o desafio.","Força global com controle de altura corporal."],
+["Amarelinha Completa 1 a 8","grossa","Giz ou fita crepe","Desenhe a amarelinha tradicional: a criança pula alternando um pé (casas simples) e dois pés (casas duplas), ida e volta.","Alternância de apoios, ritmo e salto preciso."],
+["Trave Estreita com Obstáculo","equilibrio","Fita no chão + 2 brinquedos pequenos","Andando sobre a linha, a criança precisa passar POR CIMA de dois brinquedos colocados na linha, sem sair dela nem derrubá-los.","Equilíbrio dinâmico com desvio de obstáculo."],
+["Recorte de Formas Simples","fina","Tesoura infantil + papel com círculo e quadrado desenhados","A criança recorta seguindo a linha do quadrado (mais fácil) e depois do círculo (mais difícil). Supervisione sempre.","Domínio da tesoura com mudança de direção."],
+["Corrida do Carrinho de Mão","forca","Um adulto","Segure os tornozelos da criança enquanto ela anda com as mãos por 4 a 5 metros. Marquem o recorde da semana!","Força intensa de braços e core estabilizador."],
+["Pular Corda Balançante","grossa","1 corda","Balance a corda baixinho de um lado para o outro (“cobrinha”) e a criança pula por cima sem ser tocada. Aumente a velocidade aos poucos.","Timing de salto e leitura de movimento."],
+["Flamingo com Bola nas Mãos","equilibrio","1 bola pequena","Em um pé só, a criança joga a bolinha para cima e pega, sem colocar o pé no chão. Conte quantas pegadas seguidas ela consegue.","Equilíbrio unipodal com dupla tarefa."],
+["Dobradura Simples","fina","Papéis quadrados","Ensine dobras básicas: dobrar ao meio juntando as pontinhas com precisão, fazer um “sorvete” (cone) e um chapéu. Capriche nos vincos.","Precisão bimanual e força de dedos no vinco."],
+["Agachamento do Coelhinho","forca","5 brinquedos pequenos espalhados","A criança agacha completamente (bumbum perto do chão, calcanhar no chão) para pegar cada brinquedo e guarda numa caixa, um por vez.","Agachamento profundo com padrão correto."],
+["Zigue-Zague Correndo","grossa","5 garrafas PET ou almofadas em linha","Espalhe os obstáculos em linha com 1 metro entre eles e a criança corre em zigue-zague entre eles, ida e volta, sem derrubar.","Agilidade e mudança rápida de direção."],
+["Ponte Lateral do Filhote","forca","Tapete","Deitada de lado, apoiada no antebraço, a criança levanta o quadril formando uma rampa reta e segura 5 segundos. Troca o lado.","Fortalece os músculos laterais do tronco."],
+["Alinhavo de Cadarço no Tênis","fina","1 tênis com cadarço","A criança passa o cadarço pelos furos do tênis, de baixo para cima, alternando os lados. Ainda não precisa dar o laço!","Prepara para amarrar o sapato sozinha."],
+["Estátua do Flamingo Cego","equilibrio","Nenhum material","Em um pé só, a criança fecha os olhos e tenta segurar contando até 3. Fique por perto! Aumente 1 segundo por dia.","Equilíbrio sem apoio visual — grande salto de dificuldade."],
+["Arremesso por Cima do Ombro","grossa","3 bolinhas de meia + 1 balde","Ensine o arremesso por cima do ombro (mão passa perto da orelha) mirando no balde a 3 passos. Vá afastando o balde.","Padrão maduro de arremesso."],
+["Caminhada do Garçom","postura","1 bandeja ou tábua + 1 copo plástico vazio","A criança atravessa a sala segurando a bandeja com o copo em cima, sem deixar cair, coluna reta e olhar para frente.","Postura ereta com atenção dividida."],
+["Contas no Barbante com Padrão","fina","Macarrão colorido ou contas grandes + barbante","Agora com sequência: monte um padrão (2 cores alternadas) e a criança continua o colar seguindo o padrão.","Coordenação fina com raciocínio de sequência."],
+["Salto do Riacho","grossa","2 fitas paralelas no chão","As fitas são as margens do riacho: a criança salta por cima sem “molhar os pés”. Afaste as fitas 10 cm a cada rodada.","Salto horizontal com noção de distância crescente."],
+["Remador Sentado","postura","1 cabo de vassoura","Sentados no chão frente a frente, segurem juntos o cabo e “remem”: um puxa enquanto o outro inclina, com as costas sempre retas.","Fortalece as costas e ensina inclinação com coluna neutra."],
+["Prancha com Toque no Ombro","forca","Tapete","Na prancha (pode ser com joelhos apoiados), a criança tira uma mão do chão e toca o ombro oposto, alternando, 10 vezes, sem balançar o corpo.","Estabilidade de core anti-rotação."],
+["Rebater Balão","grossa","1 balão de festa","Mantenham o balão no ar rebatendo alternadamente: só mão direita, depois só esquerda, depois com a cabeça. Contem os toques sem deixar cair.","Coordenação olho-mão com objeto lento e seguro."]
+],
+av:[
+["Circuito Comando Surpresa","grossa","Almofadas, fita, corda, balde e bolinhas","Monte 4 estações (pular, equilibrar, rastejar, arremessar) e sorteie a ordem gritando comandos. A criança executa a sequência de memória.","Integra habilidades com memória e velocidade de reação."],
+["Prancha Desafio 20 Segundos","forca","Tapete + relógio","A criança segura a prancha completa (nos pés, corpo reto) por 20 segundos. Crie um “ranking da família” na geladeira.","Resistência de core em nível avançado para a idade."],
+["Trave de Costas","equilibrio","Fita reta no chão","A criança atravessa a linha andando de costas, calcanhar tocando na ponta do outro pé, devagar e sem sair da fita.","Equilíbrio refinado com propriocepção."],
+["Recorte de Espiral","fina","Papel com espiral desenhada + tesoura infantil","Desenhe uma espiral num círculo de papel e a criança recorta acompanhando a linha até o centro, criando uma “cobra mola”.","Controle contínuo de tesoura em curva."],
+["Flexão na Parede","forca","Parede","Em pé, a um passo da parede, mãos apoiadas na altura do peito: a criança dobra os braços aproximando o nariz da parede e empurra de volta. 8 repetições.","Introduz o padrão de flexão com segurança."],
+["Corda Girando Baixinha","grossa","1 corda","Gire a corda em círculo rente ao chão (você no centro) e a criança pula quando a corda passar pelos pés dela. O clássico “relógio”.","Timing de salto com objeto em movimento circular."],
+["Avião Livre 10 Segundos","equilibrio","Nenhum material","Sem apoio: tronco inclinado à frente, perna esticada atrás, braços de asa, segurando 10 segundos em cada perna, sem cair.","Equilíbrio unipodal avançado com tronco dissociado."],
+["Desenhar na Vertical","fina","Papel colado na parede + giz de cera","Cole o papel na altura dos olhos e a criança desenha em pé: círculos grandes, chuva de risquinhos, ondas do mar.","Fortalece ombro e punho na posição ideal pré-escrita."],
+["Agachamento com Salto","forca","Espaço livre","A criança agacha e explode num salto para cima, esticando os braços para “pegar uma estrela”. 8 saltos com pausa entre eles.","Potência de pernas com aterrissagem controlada."],
+["Pega-Rabo","grossa","2 panos ou meias penduradas no cós do shorts","Cada um com um “rabo” pendurado atrás: vence quem pegar o rabo do outro primeiro, sem segurar o adversário. Melhor de 5!","Agilidade, esquiva e reação em jogo real."],
+["Escrever no Ar e Adivinhar","fina","Nenhum material","Um desenha uma letra ou número gigante no ar com o dedo, o outro adivinha. Depois desenhe com o pé, com o cotovelo, com a cabeça!","Memória motora dos traçados e consciência corporal."],
+["Ponte de Uma Perna","forca","Tapete","Na ponte, a criança estica uma perna para o alto e segura o quadril alinhado por 3 segundos. Troca. 4 vezes cada perna.","Glúteos e core com estabilidade assimétrica."],
+["Salto com Palma","grossa","Espaço livre","A criança pula e bate uma palma no ar antes de cair; depois tenta duas palmas no mesmo salto. Contem juntos!","Coordenação no ar e tempo de voo."],
+["Torre com a Mão Não Dominante","fina","10 copos plásticos","O desafio: montar a pirâmide de copos usando SÓ a mão que ela usa menos. Cronometrem e comparem com a mão boa.","Estimula o lado não dominante e o cérebro inteiro."],
+["Postura do Guerreiro","postura","Tapete","Ensine a pose: perna da frente dobrada, de trás esticada, braços abertos firmes, olhar na mão da frente. Segure 10 segundos de cada lado, respirando.","Força de pernas, estabilidade e postura consciente."],
+["Corrida de Saco","grossa","1 fronha grande ou saco resistente","Dentro da fronha, segurando as bordas, a criança pula até a linha de chegada. Aposte corrida com irmãos ou com você!","Salto potente repetido com equilíbrio dinâmico."],
+["Caranguejo Sobe Escada","forca","Escada com poucos degraus (supervisão total)","Na posição de caranguejo, a criança sobe 2 ou 3 degraus de costas, devagar, com você ao lado o tempo todo.","Força avançada de braços e pernas com coordenação."],
+["Trilha de Pedras Flutuantes","equilibrio","5 almofadas pequenas espaçadas","Atravesse a sala pisando só nas “pedras”, que agora estão mais afastadas, exigindo passos longos e equilíbrio em um pé entre elas.","Equilíbrio dinâmico com transferência de peso."],
+["Origami Barquinho","fina","Papel retangular","Ensine passo a passo o clássico barquinho de papel. Depois façam uma frota e brinquem na bacia com água!","Sequência de dobras precisas com recompensa lúdica."],
+["Desafio Final: Estátua Equilibrista","equilibrio","Livro + fita no chão","O teste dos campeões: atravessar a linha com livro na cabeça, parar no meio, ficar em um pé só por 5 segundos e completar a travessia. Valendo medalha de papel!","Consolida postura, equilíbrio e controle total."]
+]};
+</script>
+<script>
+DATA["5-6"]={
+ini:[
+["Polichinelo do Palhaço","grossa","Espaço livre","Ensine o polichinelo: pula abrindo pernas e braços ao mesmo tempo, depois fecha. Comece devagar, contando em voz alta até 10.","Coordenação simultânea de braços e pernas."],
+["Prancha de Antebraços","forca","Tapete","Apoiada nos antebraços e pés (ou joelhos), corpo reto como uma tábua, a criança segura 15 segundos. Corrija o bumbum: nem alto, nem caído.","Core forte para sustentar a postura na escola."],
+["Andar sobre Corda Bamba de Fita","equilibrio","Fita crepe longa em curvas","Faça um caminho de fita com curvas suaves pelo cômodo e a criança percorre pé ante pé, sem sair, como equilibrista de circo.","Equilíbrio dinâmico com trajeto variável."],
+["Traçado entre Linhas","fina","Papel com estradas de 1 cm de largura desenhadas + lápis","Desenhe caminhos com duas linhas paralelas (retos, curvos, zigue-zague) e a criança traça no meio sem tocar as bordas.","Controle de lápis, precisão pré-escrita."],
+["Agachamento de Parede com Contagem","forca","Parede","Sentada na “cadeira invisível” contra a parede, coxas paralelas ao chão, a criança segura enquanto recita o alfabeto ou conta até 15.","Resistência de pernas com foco mental."],
+["Corrida de Revezamento Doméstico","grossa","2 colheres + 2 batatas ou bolinhas","Cada um leva a batata na colher até a marca e volta, sem deixar cair. Se cair, volta ao início! Melhor de 3 corridas.","Corrida com controle e estabilidade de mão."],
+["Passo Torneado","equilibrio","Fita reta no chão","A criança anda na linha encostando o calcanhar de um pé na ponta do outro a cada passo (marcha tandem), olhando para frente.","Equilíbrio refinado usado em avaliações motoras."],
+["Recorte e Colagem de Cenas","fina","Revistas velhas, tesoura infantil, cola e papel","A criança recorta figuras que gosta das revistas e monta uma cena colando no papel: “monte o seu dia perfeito”.","Tesoura, cola e composição em uma atividade só."],
+["Ponte com Passos de Formiga","forca","Tapete","Na ponte de quadril elevado, a criança dá passinhos minúsculos afastando os pés e depois aproximando, sem deixar o quadril cair.","Glúteos e controle pélvico dinâmico."],
+["Bola na Parede: Jogar e Pegar","grossa","1 bola média e parede","A criança joga a bola na parede e pega com as duas mãos antes de quicar. Depois: deixando quicar 1 vez. Conte pegadas seguidas.","Recepção de bola, timing e olho-mão."],
+["Dedos que Contam Sozinhos","fina","Nenhum material","Com a mão aberta, a criança toca o polegar em cada dedo em ordem (indicador → mínimo) e volta. Depois com as duas mãos ao mesmo tempo.","Dissociação de dedos, base para digitação e instrumentos."],
+["Estátua com Poses Difíceis","postura","Música","Dança congelada, mas agora as estátuas têm tema: “estátua de flamingo”, “estátua de guerreiro”, “estátua torcida”. Segure 5 segundos cada.","Controle postural em posições variadas."],
+["Salto Lateral da Linha","grossa","1 fita reta no chão","Com os dois pés juntos, a criança salta lateralmente sobre a linha, ida e volta, o mais rápido possível por 20 segundos. Conte os saltos!","Agilidade lateral e resistência de salto."],
+["Rolinho de Massinha Milimétrico","fina","Massinha + 1 palito de picolé","A criança faz cobrinhas de massinha e corta com o palito em pedacinhos do mesmo tamanho, enfileirando como um trenzinho.","Força graduada e noção de medida com as mãos."],
+["Gato e Vaca com Respiração","postura","Tapete","De quatro apoios: solta o ar arqueando as costas para cima (gato), puxa o ar baixando a barriga (vaca). 10 ciclos lentos.","Mobilidade de coluna e consciência respiratória."],
+["Chute com Corrida de Aproximação","grossa","Bola + gol improvisado","Agora com 3 passos de corrida antes do chute: a criança se aproxima e chuta a bola no gol sem parar o movimento.","Encadeia corrida e chute — padrão de jogo real."],
+["Equilíbrio no Pé Dominante e no Outro","equilibrio","Cronômetro do celular","Cronometre quanto tempo a criança fica em cada pé. Anote os dois tempos e acompanhem a evolução semanal no papel da geladeira.","Detecta assimetrias e motiva pela evolução visível."],
+["Abotoar e Desabotoar","fina","Camisa ou casaco com botões médios","Fora do corpo (roupa na mesa), a criança abotoa e desabotoa toda a fileira. Depois, o desafio: fazer vestida na própria roupa.","Autonomia no vestir e pinça funcional."],
+["Caminhada com Livro e Missões","postura","1 livro","Com o livro na cabeça, a criança cumpre missões: pegar um brinquedo no chão (agachando reto!), girar devagar, sentar e levantar.","Postura alinhada durante movimentos do cotidiano."],
+["Corrida Para Trás Controlada","grossa","Espaço livre e seguro","Marque 5 metros e a criança corre de costas, devagar no início, olhando por cima do ombro. Depois cronometre com segurança.","Coordenação e confiança em deslocamento reverso."],
+["Prendedores em Círculo","fina","10 pregadores + 1 prato de papelão","A criança prende os 10 pregadores em volta do prato formando um sol, depois retira todos. Cronometre e desafie o recorde.","Resistência de pinça e ritmo de trabalho manual."],
+["Super Salto do Degrau com Pose","forca","Degrau baixo ou caixote firme","A criança salta do degrau e aterrissa “colada” no chão, joelhos dobrados, braços à frente, segurando a pose de super-herói por 3 segundos.","Aterrissagem segura e absorção de impacto."]
+],
+int:[
+["Polichinelo Cruzado","grossa","Espaço livre","Variação: em vez de abrir e fechar, a criança cruza os pés alternando qual fica na frente, cruzando também os braços. 15 repetições.","Coordenação cruzada complexa entre hemisférios."],
+["Prancha com Passeio de Mãos","forca","Tapete","Na prancha alta, a criança caminha com as mãos para a direita e para a esquerda, mantendo o corpo reto, como um ponteiro de relógio.","Core dinâmico e força de ombros."],
+["Trave com Missão de Memória","equilibrio","Fita no chão + 3 objetos","Ande na linha e, no caminho, pegue 3 objetos agachando sem sair da fita. No final, recite os objetos na ordem em que pegou.","Equilíbrio com dupla tarefa cognitiva."],
+["Letras Pontilhadas","fina","Papel com letras grandes pontilhadas + lápis","Faça as letras do nome da criança em pontilhado e ela cobre os traçados no sentido correto da escrita. Uma letra bem feita vale mais que dez apressadas.","Traçado correto das letras com controle."],
+["Flexão de Joelhos","forca","Tapete","Flexão com joelhos apoiados: mãos na largura dos ombros, corpo reto do joelho à cabeça, desce o peito perto do chão e sobe. 6 a 8 repetições.","Força real de braços e peito com técnica."],
+["Pular Corda de Verdade","grossa","1 corda de pular no tamanho da criança","Hora do marco: a criança gira a corda e pula. Comece passo a passo — girar e passar andando, depois girar e saltar. Comemore o primeiro pulo completo!","Coordenação global de alto nível e ritmo."],
+["Avião com Troca no Comando","equilibrio","Nenhum material","Na pose do avião, ao seu comando (“troca!”), a criança troca de perna com o mínimo de apoio possível entre uma e outra.","Transição de equilíbrio entre apoios."],
+["Origami Avião com Teste de Voo","fina","Folhas de papel","Dobrem juntos aviões de papel caprichando nos vincos. Depois façam um campeonato de distância no corredor. O capricho da dobra melhora o voo!","Precisão de dobras com feedback imediato."],
+["Escalador Acelerado","forca","Tapete","O escalador de montanha, agora rápido: na prancha, alternar joelhos ao peito em ritmo de corrida por 15 segundos. Descanso e mais 2 rodadas.","Core, cardio e coordenação em intensidade."],
+["Quique e Pegue com Uma Mão","grossa","1 bola que quica","A criança quica a bola no chão e pega com uma mão só. Depois: quicar continuamente com a mão dominante 10 vezes, depois com a outra.","Controle de drible, preparação para esportes com bola."],
+["Ponte Lateral Completa","forca","Tapete","Prancha lateral nos pés (não mais no joelho): corpo reto de lado, apoiado num antebraço, 10 segundos de cada lado.","Oblíquos fortes para estabilidade de tronco."],
+["Laço do Tênis Passo a Passo","fina","Tênis com cadarço","Ensine o laço com o método das “orelhas de coelho”: duas alças, cruza, passa por baixo, aperta. Treinem uma etapa por dia até sair sozinho.","Marco de autonomia da coordenação fina."],
+["Equilíbrio na Almofada","equilibrio","1 almofada firme","Em pé sobre a almofada (superfície instável), a criança equilibra em um pé só por 5 segundos cada lado. Perto de uma parede por segurança.","Tornozelos fortes e reequilíbrio constante."],
+["Arremesso com Passo Contrário","grossa","Bolinhas de meia + balde a 4 passos","Refinando o arremesso: ao lançar com a mão direita, dar um passo à frente com o pé ESQUERDO (e vice-versa). Esse detalhe muda tudo!","Padrão maduro de arremesso com transferência de peso."],
+["Sentar e Levantar Sem as Mãos","postura","1 cadeira","Da cadeira, a criança levanta e senta 10 vezes sem apoiar as mãos em nada, com as costas retas e pés firmes no chão.","Força funcional de pernas e alinhamento postural."],
+["Recorte de Boneco Articulado","fina","Papelão fino, tesoura, colchetes ou barbante","A criança recorta partes do corpo de um boneco (cabeça, tronco, braços, pernas) e vocês unem com colchetes, criando um boneco que mexe.","Recorte complexo com projeto de várias etapas."],
+["Salto à Distância com Marca","grossa","Fita métrica ou passos como medida","Salto horizontal oficial: pés juntos, balança os braços e salta. Meçam! Anotem o recorde da semana e celebrem cada centímetro a mais.","Potência de pernas com metas visíveis."],
+["Remo Curvado com Garrafas","postura","2 garrafas PET de 500 ml com água","Tronco inclinado à frente com costas RETAS, uma garrafa em cada mão: puxar os cotovelos para trás juntando as escápulas. 10 repetições.","Fortalece as costas — antídoto da postura de tela."],
+["Drible de Cones em Corrida","grossa","5 garrafas ou brinquedos em linha","Conduzindo a bola com os pés, a criança faz o zigue-zague entre os obstáculos sem perder a bola, ida e volta.","Condução de bola com controle e visão."],
+["Prancha de Costas (Mesa)","forca","Tapete","Sentada, mãos atrás do quadril, a criança eleva o quadril até o corpo formar uma mesa reta, segurando 10 segundos, olhando para o teto.","Fortalece a cadeia posterior, ombros e punhos."]
+],
+av:[
+["Circuito Cronometrado da Semana","grossa","Corda, fita, almofadas, bola e balde","Monte um circuito fixo de 5 estações e cronometrem TODA SEMANA o mesmo percurso. Façam um gráfico simples da evolução do tempo.","Condicionamento geral com progresso mensurável."],
+["Flexão Completa","forca","Tapete","A flexão de verdade: corpo reto dos pés à cabeça, desce controlado e sobe. Comece com 3 bem feitas — qualidade sempre acima de quantidade.","Força de padrão adulto adaptada e conquistada."],
+["Corda Bamba de Costas com Missão","equilibrio","Fita no chão + saquinho na cabeça","Atravessar a linha de costas COM o saquinho na cabeça. Caiu o saquinho ou saiu da linha? Volta ao começo, rindo.","Equilíbrio reverso com controle postural máximo."],
+["Recorte de Curvas Fechadas","fina","Papel com desenhos de nuvens e estrelas + tesoura","Recortar contornos com curvas fechadas e pontas (estrela é o chefão final). Cada figura recortada vira decoração do quarto.","Domínio avançado da tesoura."],
+["Burpee do Foguete","forca","Espaço livre","O movimento completo: agacha, apoia as mãos, estica as pernas para trás, volta e salta esticado como um foguete. 5 repetições caprichadas.","Movimento composto de corpo inteiro."],
+["Pular Corda: 10 Seguidos","grossa","Corda de pular","A meta avançada: 10 pulos consecutivos sem errar. Depois, desafios: pular com pés alternados, pular andando para frente.","Resistência, ritmo e coordenação contínua."],
+["Ioga do Equilíbrio: Árvore","equilibrio","Tapete","Pose da árvore: um pé apoiado na parte interna da perna oposta (nunca no joelho), mãos juntas no peito, depois esticadas acima. 15 segundos cada lado.","Equilíbrio estático maduro com respiração."],
+["Caligrafia de Pai para Filho","fina","Caderno de caligrafia improvisado (linhas de 1 cm)","Escreva uma palavrinha secreta bem caprichada e a criança copia embaixo com o mesmo capricho. Troquem bilhetes caprichados a semana toda.","Escrita com modelo, capricho e vínculo afetivo."],
+["Agachamento Búlgaro Kids","forca","Sofá ou banquinho baixo","Um pé apoiado atrás no banquinho, a criança agacha com a perna da frente, desce devagar e sobe. 5 de cada lado, perto de um apoio.","Força unilateral de pernas e equilíbrio combinados."],
+["Rebatida com a Mão","grossa","Balão ou bola leve","Você lança a bola devagar e a criança rebate com a palma da mão aberta, como um saque de vôlei. Conte as rebatidas certeiras.","Interceptação de objeto em movimento — timing avançado."],
+["Escrita Espelhada no Ar","fina","Nenhum material","Frente a frente, os dois desenham a MESMA letra no ar ao mesmo tempo, como espelho um do outro, cada vez mais rápido sem errar.","Integração visomotora e lateralidade."],
+["Ponte com Elevação de Perna em Movimento","forca","Tapete","Na ponte alta, a criança estica uma perna e desenha círculos no ar com o pé, 5 para cada lado, sem deixar o quadril cair.","Core e glúteos em estabilidade máxima."],
+["Pega-Pega dos Movimentos","grossa","Espaço livre","Pega-pega onde só se pode fugir do jeito sorteado: pulando num pé, de costas, agachado, ou em passos de gigante. Troque a cada rodada.","Adaptação motora sob pressão do jogo."],
+["Miçangas ou Grãos: Arte na Linha","fina","Grãos de feijão e milho + cola + desenho simples","A criança contorna um desenho colando grão por grão sobre a linha, alternando feijão e milho. Trabalho de artista: um pouco por dia.","Precisão de pinça em projeto de longa duração."],
+["Postura do Guerreiro 3","postura","Tapete","O desafio da ioga: tronco inclina à frente enquanto uma perna sobe atrás, corpo em “T”, braços esticados à frente. 10 segundos por lado.","Equilíbrio, força postural e concentração juntos."],
+["Corrida de Velocidade 20 Metros","grossa","Quintal, praça ou corredor do prédio","Marque 20 metros e cronometre tiros de corrida com largada agachada tipo atleta: “em suas marcas... já!”. 4 tiros com descanso entre eles.","Velocidade máxima com técnica de largada."],
+["Caranguejo Futebol","forca","1 bola leve + 2 gols de almofada","Partida de futebol onde os dois jogam na posição de caranguejo, chutando a bola com os pés sem sentar no chão. Primeiro a 3 gols!","Força de braços e core durante um jogo de verdade."],
+["Slackline de Corda no Chão","equilibrio","1 corda grossa esticada no chão","Andar descalço sobre a corda (não fita), sentindo com a sola dos pés, ida de frente e volta de lado, sem pisar fora.","Propriocepção plantar intensa e ajuste fino."],
+["Dobradura Copo que Funciona","fina","Papel quadrado","Ensine a dobradura do copinho de papel e depois teste com água de verdade: se a dobra estiver caprichada, o copo segura! ","Precisão de dobras com teste funcional real."],
+["Prova dos Campeões","equilibrio","Fita, livro, bola e cronômetro","A prova final da faixa: andar na linha com livro na cabeça, parar, equilibrar em um pé por 10 segundos, quicar a bola 5 vezes e finalizar com um salto com giro. Medalha garantida!","Integra equilíbrio, postura, coordenação e confiança."]
+]};
+</script>
+<script>
+DATA["7-8"]={
+ini:[
+["Agachamento Perfeito","forca","Espaço livre","Ensine o padrão: pés na largura dos ombros, bumbum para trás como se fosse sentar numa cadeira, calcanhares no chão, peito aberto. 10 repetições lentas.","Padrão de agachamento correto para a vida toda."],
+["Escada de Agilidade de Fita","grossa","Fita crepe formando 8 quadrados em linha","Monte a “escada” no chão e ensine o passo básico: um pé em cada quadrado, correndo leve na ponta dos pés, ida e volta.","Velocidade de pés e coordenação rítmica."],
+["Equilíbrio com Olhos Fechados","equilibrio","Cronômetro","Em pé, pés juntos, olhos fechados, braços cruzados: quanto tempo sem desequilibrar? Depois o desafio real: um pé só de olhos fechados.","Recalibra o equilíbrio sem a visão."],
+["Caligrafia com Letra Cursiva","fina","Caderno pautado + lápis","Treinem juntos 3 letras cursivas por dia, caprichando nas ligações. No fim da semana, a criança escreve o nome completo em cursiva.","Fluidez e legibilidade da escrita."],
+["Prancha com Respiração","forca","Tapete + relógio","Prancha de antebraços por 20 segundos respirando fundo e devagar (sem prender o ar!). Evolua 5 segundos por semana.","Core resistente com controle respiratório."],
+["Embaixadinha de Balão","grossa","1 balão de festa","Manter o balão no ar usando só os pés e joelhos, sem as mãos. Conte os toques. Depois: alternar pé direito e esquerdo obrigatoriamente.","Introduz a embaixadinha com objeto lento."],
+["Marcha Tandem de Costas","equilibrio","Fita reta no chão","Andar para trás na linha encostando a ponta do pé no calcanhar do outro a cada passo, devagar e preciso.","Equilíbrio dinâmico reverso refinado."],
+["Dado dos Exercícios","grossa","1 dado (ou papéis numerados)","Cada número vale um exercício (1=5 polichinelos, 2=corrida no lugar, 3=agachamentos...). Joguem o dado 10 vezes e cumpram tudo!","Variedade de movimentos com sorte e risadas."],
+["Recorte de Modelos para Montar","fina","Impressos ou desenhos de caixinhas/dados para recortar e colar","A criança recorta o molde, vinca as bordas e cola formando um objeto 3D (dado, casinha).","Recorte, vinco e montagem tridimensional."],
+["Corrida Estacionária de Joelhos Altos","grossa","Espaço livre","Corrida no lugar levantando os joelhos até a altura do quadril, braços coordenados, 20 segundos fortes + 20 de descanso, 4 rodadas.","Condicionamento e mecânica de corrida."],
+["Superman com Nado","postura","Tapete","De barriga para baixo, braços e pernas elevados, a criança faz movimento de nadar (braçadas e pernadas curtas) por 15 segundos.","Resistência da musculatura das costas."],
+["Malabarismo com 1 Bola","fina","1 bolinha ou meia enrolada","Base do malabarismo: lançar a bolinha de uma mão à outra em arco na altura dos olhos, sem olhar para as mãos. 20 lançamentos limpos.","Precisão de lançamento e recepção cruzada."],
+["Salto Lateral com Cone Central","grossa","1 garrafa PET","Saltar lateralmente por cima da garrafa com os dois pés juntos, ida e volta, por 20 segundos. Conte os saltos e anote o recorde.","Potência lateral e agilidade."],
+["Ponte de Glúteos com Pausa","forca","Tapete","Ponte clássica, mas segurando 5 segundos no topo com o bumbum bem apertado, descendo devagar. 10 repetições.","Glúteos fortes que protegem coluna e joelhos."],
+["Alongamento do Despertar","postura","Tapete","Sequência matinal de 5 poses: alcançar o teto, tocar os pés, girar o tronco, abraçar os joelhos, gato-vaca. 20 segundos cada.","Mobilidade e consciência corporal diária."],
+["Passe de Peito e Quicado","grossa","1 bola média","Em dupla: passe de peito (empurrar dos ombros) e passe quicado (a bola quica uma vez no meio). 20 de cada, aumentando a distância.","Padrões de passe do basquete e handebol."],
+["Digitação dos Dez Dedos no Ar","fina","Uma mesa","Toque de piano na mesa: cada dedo “digita” em sequência do mindinho ao polegar e volta, as duas mãos juntas, cada vez mais rápido sem atropelar.","Independência dos dedos das duas mãos."],
+["Deslocamento Defensivo","grossa","2 marcas a 3 metros","Deslocar-se de lado (passo lateral sem cruzar os pés), tocando cada marca, joelhos flexionados como um jogador de basquete na defesa. 30 segundos.","Deslocamento lateral atlético."],
+["Equilíbrio de Livro com Escrita","postura","Livro + papel e lápis na mesa","O desafio duplo: escrever uma frase inteira com o livro equilibrado na cabeça, mantendo a coluna reta na cadeira.","Postura sentada correta durante tarefas escolares."],
+["Flexão Inclinada no Sofá","forca","Sofá firme ou banco","Mãos no assento do sofá, corpo reto e inclinado, pés no chão: flexões com amplitude total. 8 repetições com o corpo travado.","Progressão intermediária rumo à flexão no chão."],
+["Nó e Laço em Corda Grossa","fina","1 corda ou cadarço grosso","Ensine 3 nós úteis: o nó simples, o nó duplo e o laço firme. Depois, desafie a criança a fazer com os olhos fechados.","Destreza manual funcional para a vida."],
+["Estrela de 5 Pontas","equilibrio","Espaço livre","Em pé, abrir braços e pernas como estrela, e ao comando levantar UMA perna lateralmente mantendo os braços abertos, 5 segundos por lado.","Equilíbrio lateral e força de quadril."]
+],
+int:[
+["Escada de Agilidade: 3 Padrões","grossa","Fita formando a escada no chão","Aprenda 3 padrões: dois pés por quadrado, passos laterais e “entra-entra-sai-sai”. Faça cada padrão 4 vezes buscando velocidade limpa.","Repertório de pés rápidos e memória motora."],
+["Flexão no Chão com Meta Semanal","forca","Tapete","Estabeleça a meta: se hoje faz 3 flexões completas, a meta da semana é 5. Registrem num papel na parede. Sempre com o corpo reto!","Força progressiva com metas próprias."],
+["Avião com Olhos Fechados","equilibrio","Tapete por perto","A pose do avião (tronco à frente, perna atrás), agora com olhos fechados por 5 segundos. Um salto enorme de dificuldade!","Equilíbrio proprioceptivo sem visão."],
+["Malabarismo com 2 Bolas","fina","2 bolinhas ou meias","O padrão da troca: lança a bola 1 em arco, quando ela atinge o topo, lança a bola 2 da outra mão, e pega as duas. Treino de 5 minutos por dia.","Coordenação bimanual assíncrona — nível avançado."],
+["Corrida com Mudança de Comando","grossa","Espaço livre","A criança corre e você grita comandos aleatórios: “senta!”, “gira!”, “pula!”, “de costas!”. Ela executa e segue correndo. 2 minutos intensos.","Reação, frenagem e retomada — agilidade real de jogo."],
+["Pular Corda: Variações","grossa","Corda de pular","Já domina o básico? Agora: pular alternando os pés (corridinha), pular com um pé só (5 de cada), e a “sineta” (pés juntos pra frente e pra trás).","Repertório rítmico avançado com a corda."],
+["Prancha Lateral com Elevação","forca","Tapete","Na prancha lateral completa, a criança eleva a perna de cima e segura 3 segundos, 5 vezes de cada lado, sem deixar o quadril cair.","Oblíquos e quadril em força máxima."],
+["Desenho de Observação","fina","Objeto simples (caneca, fruta) + papel e lápis","Escolha um objeto real e a criança desenha olhando MAIS para o objeto do que para o papel, capturando forma e detalhes. 10 minutos de silêncio artístico.","Integração olho-mão de precisão e paciência."],
+["Agachamento com Salto ao Alvo","forca","Fita marcando alturas na parede","Agachar e saltar tocando a marca na parede o mais alto possível. Suba a fita 2 cm quando a criança alcançar 5 vezes seguidas.","Potência vertical com meta visível."],
+["Quicar Duas Bolas ao Mesmo Tempo","grossa","2 bolas que quicam","Uma bola em cada mão, quicando as duas simultaneamente. Depois alternadas (uma sobe enquanto a outra desce). Conte o recorde de quiques.","Dissociação das mãos em ritmo — coordenação de elite."],
+["Caminhada do Fazendeiro","forca","2 garrafas PET cheias ou sacolas com peso leve","Carregar um peso em cada mão andando com postura perfeita (ombros para trás, olhar à frente) por 15 metros, sem inclinar o corpo.","Força de pegada, ombros e postura sob carga."],
+["Bordado em Papelão","fina","Papelão furado com desenho + agulha de plástico ou cadarço","Desenhe um coração ou estrela em furos no papelão e a criança borda seguindo o contorno com pontos por cima e por baixo.","Sequência bimanual fina com resultado artístico."],
+["Equilíbrio na Almofada com Bola","equilibrio","Almofada firme + bola","Em pé na almofada com UM pé só, jogar e receber a bola que você lança. 5 recepções de cada lado sem cair.","Equilíbrio instável com tarefa externa."],
+["Sprint com Largada Deitada","grossa","Espaço de 15 metros","A criança começa deitada de barriga para baixo; ao seu apito, levanta o mais rápido possível e dispara na corrida. 5 largadas.","Explosão de levantamento e aceleração."],
+["Remo Curvado + Elevação Lateral","postura","2 garrafas de 500 ml","Circuito de costas: 10 remadas curvadas + 10 elevações laterais de braços (até a altura dos ombros), com pausas. 2 rodadas.","Costas e ombros fortes contra a postura curvada."],
+["Avião de Papel de Competição","fina","Papéis e régua","Pesquisem juntos 2 modelos diferentes de dobradura de avião, capriche nos vincos com a régua e façam o campeonato: distância e tempo de voo.","Dobras de precisão com engenharia divertida."],
+["Circuito de Saltos Combinados","grossa","Fita no chão","Sequência marcada: 2 saltos para frente + 2 laterais + 1 giro de meia-volta + salto final à distância. Decorar e executar sem parar.","Combinação de saltos com memória de sequência."],
+["Parada de Ombros Assistida","forca","Tapete + parede","Deitada, a criança eleva as pernas e o quadril apoiando as mãos na lombar, formando uma “vela” com os pés em direção ao teto. Segure 10 segundos.","Força de core, controle invertido e coragem."],
+["Passe em Movimento","grossa","1 bola","Os dois caminhando lado a lado trocando passes sem parar de andar. Evoluam para trotar. O desafio é não errar o alvo em movimento.","Passe dinâmico — fundamento de todos os esportes coletivos."],
+["Tangram ou Quebra-Cabeça de Formas","fina","Tangram recortado em papelão (7 peças)","Recortem juntos as 7 peças do tangram e a criança monta figuras: casa, gato, barco. Uma figura nova por dia.","Rotação mental, encaixe e precisão de manipulação."]
+],
+av:[
+["Circuito Militar Kids","grossa","Corda, almofadas, fita, cadeiras","5 estações intensas: rastejar sob a mesa, 10 polichinelos, escada de agilidade, 5 flexões, sprint final. 3 voltas cronometradas com descanso.","Condicionamento físico completo em formato de missão."],
+["Flexão com Palma","forca","Tapete","Para quem já domina a flexão: descer controlado e subir com explosão tirando as mãos do chão para uma palma rápida. 3 a 5 repetições.","Potência de membros superiores."],
+["Ioga: Sequência do Guerreiro Completa","equilibrio","Tapete","Encadear Guerreiro 1 → Guerreiro 2 → Guerreiro 3 de cada lado, respirando e segurando 10 segundos em cada pose, sem apoiar o pé no meio.","Força, equilíbrio e fluidez em sequência contínua."],
+["Malabarismo com 3 Bolas: Iniciação","fina","3 bolinhas","O padrão cascata: com 2 bolas numa mão e 1 na outra, lançar em sequência 1-2-3 e tentar pegar todas. Meta realista: 3 trocas seguidas em 2 semanas de treino.","O ápice da coordenação olho-mão bilateral."],
+["Pistol Squat Assistido","forca","Porta ou apoio firme","Segurando no batente, a criança agacha com UMA perna só (a outra esticada à frente), desce até onde controlar e sobe. 3 de cada lado.","Força unilateral máxima de pernas."],
+["Pular Corda: Cruzado e Dupla Passagem","grossa","Corda de pular","Os golpes finais: o pulo cruzando os braços à frente, e a dupla passagem (corda passa 2 vezes num salto só). Treino diário de 5 minutos.","Maestria completa da corda."],
+["Slackline de Meio-Fio","equilibrio","Meio-fio, mureta baixa ou prancha elevada (supervisão)","Atravessar o meio-fio pé ante pé, depois de lado, depois com meia-volta no meio do caminho, sem descer.","Equilíbrio dinâmico em altura real controlada."],
+["Caligrafia Artística","fina","Caneta e papel","Escolham uma palavra especial e a criança escreve em 5 estilos: grande, pequena, gordinha, inclinada e enfeitada com sombras.","Controle expressivo avançado do traço."],
+["Burpee Completo com Flexão","forca","Espaço livre","O movimento completo: agacha, prancha, UMA flexão, volta, salto com palma acima da cabeça. 6 repetições com técnica perfeita.","O exercício mais completo do treinamento físico."],
+["Rebatidas com Raquete Improvisada","grossa","Frigideira leve ou raquete + balão/bola leve","Rebater o balão para cima contando toques, depois em dupla como “tênis de sala”. Evoluir do balão para bola leve.","Interceptação com implemento — timing refinado."],
+["Cubo Mágico ou Desafio de Montagem","fina","Cubo mágico ou quebra-cabeça 3D","Ensine os movimentos básicos do cubo (ou uma montagem LEGO por instruções). Sessões de 10 minutos com as mãos trabalhando sem parar.","Manipulação complexa com raciocínio espacial."],
+["Prancha com Arrasto de Peso","forca","1 garrafa cheia ou livro pesado","Na prancha alta, arrastar a garrafa de um lado para o outro por baixo do corpo, alternando as mãos, sem girar o quadril. 10 arrastos.","Core anti-rotação em nível atlético."],
+["Corrida de Vai-e-Vem (Shuttle Run)","grossa","2 marcas a 10 metros + 2 objetos","Teste oficial: correr, pegar o objeto, voltar, deixar, correr de novo. Cronometrar e refazer 1 vez por semana registrando a evolução.","Velocidade, agilidade e frenagem medidas."],
+["Torre de Cartas","fina","1 baralho","Construir uma torre de cartas de 2 andares (depois 3): mãos firmes, respiração calma, paciência de mestre. Caiu? Respira e recomeça.","Controle máximo de tremor e micro-ajustes."],
+["Ponte Completa (Iniciação)","forca","Tapete + supervisão","Deitada, mãos ao lado das orelhas, pés no chão: empurrar o corpo para cima formando um arco. Segurar 5 segundos. Só avance se houver conforto total.","Mobilidade e força de corpo inteiro em extensão."],
+["Jogo dos 10 Passes","grossa","1 bola + 4 jogadores (chame a família)","Duas duplas: uma tenta trocar 10 passes seguidos enquanto a outra intercepta (sem contato). Trocou 10? Ponto! Melhor de 5.","Passe sob pressão real de jogo."],
+["Handstand na Parede (Pés na Parede)","forca","Parede livre + tapete","De costas para a parede, subir os pés pela parede andando com as mãos para trás até o corpo ficar inclinado. Segurar 10 segundos e descer com controle.","Força de ombros e confiança invertida progressiva."],
+["Equilíbrio + Cálculo","equilibrio","Nenhum material","Em um pé só, a criança responde continhas que você dispara (7+8, 12-5...). Errou ou apoiou o pé? Troca a perna e recomeça.","Equilíbrio automático sob carga cognitiva."],
+["Miniatura de Origami","fina","Papéis pequenos (10x10 cm ou menos)","Refazer dobraduras que já domina (barco, avião, copo) em papel cada vez MENOR. O barquinho de 5 cm é para poucos!","Precisão fina em escala reduzida."],
+["A Prova do Atleta Completo","grossa","Corda, fita, bola, cronômetro","O exame final da faixa: 10 pulos de corda + travessia da linha de costas + 5 flexões + 10 quiques com cada mão + sprint de 10 metros. Completou sem parar? É oficialmente um atleta!","Certifica o domínio de todas as habilidades da faixa."]
+]};
+</script>
+<script>
+DATA["9-10"]={
+ini:[
+["Rotina de Aquecimento do Atleta","grossa","Espaço livre","Ensine a rotina profissional de 5 minutos: trote no lugar, polichinelos, rotação de braços, joelhos altos e calcanhares no glúteo. Vira o ritual antes de todo treino.","Cria o hábito de aquecer como os atletas de verdade."],
+["Agachamento com Pausa de 3 Segundos","forca","Espaço livre","Agachamento perfeito descendo em 3 segundos, pausando embaixo por 3, e subindo forte. 10 repetições. A lentidão é o segredo.","Força e controle sob tempo de tensão."],
+["Teste do Equilíbrio do Cegonho","equilibrio","Cronômetro","Teste oficial: em um pé, mãos na cintura, o outro pé apoiado no tornozelo. Cronometre até perder a posição. Registre e refaça mensalmente.","Linha de base mensurável do equilíbrio."],
+["Letra Cursiva Fluida com Velocidade","fina","Caderno e lápis","Copiar uma frase em cursiva caprichada, depois a mesma frase 3 vezes tentando manter a qualidade aumentando a velocidade.","Automatiza a escrita para acompanhar a escola."],
+["Prancha de 45 Segundos","forca","Tapete + relógio","Prancha de antebraços com corpo perfeitamente reto por 45 segundos, respirando. Vale distração: recitar tabuada durante!","Core de resistência para esportes e postura."],
+["Embaixadinhas de Verdade","grossa","1 bola de futebol ou similar","Começar do básico bem feito: deixar a bola quicar 1 vez entre cada toque de pé. Meta inicial: 5 toques alternando os pés.","Fundamento técnico do controle de bola."],
+["Caminhada Tandem com Rotação de Cabeça","equilibrio","Fita reta no chão","Andar na linha (calcanhar-ponta) girando a cabeça para a direita e esquerda a cada passo, sem sair da fita.","Equilíbrio com desafio vestibular — nível atleta."],
+["Malabarismo 2 Bolas Consolidado","fina","2 bolinhas","Dominar completamente a troca com 2 bolas: 20 trocas seguidas sem erro, começando com qualquer uma das mãos.","Base sólida para as 3 bolas."],
+["Corrida de 5 Minutos Contínuos","grossa","Praça, quadra ou quintal","Correr 5 minutos sem parar, em ritmo de conversa (consegue falar frases enquanto corre). Aumentar 1 minuto por semana até 15.","Base aeróbica e resistência cardiovascular."],
+["Remada + Prancha: Superséries de Costas","postura","2 garrafas com água + tapete","3 rodadas: 12 remadas curvadas + 20 segundos de prancha, sem descanso entre elas. Costas retas o tempo todo.","Blindagem postural contra horas de tela e mochila."],
+["Alfabeto com o Pé","equilibrio","Nenhum material","Em um pé só, “desenhar” no ar com o outro pé as letras do próprio nome, sem apoiar. Trocar o pé e repetir.","Equilíbrio dinâmico prolongado com mobilidade de quadril."],
+["Digitação Real no Teclado","fina","Computador, tablet ou desenho de teclado em papel","Ensine a posição base (F e J) e treine digitar palavras simples sem olhar para as mãos. 10 minutos por dia.","Habilidade fina essencial para os estudos."],
+["Salto Vertical com Medição","forca","Parede + giz ou fita","Medir o alcance parado, depois saltar e marcar o ponto mais alto. A diferença é o salto vertical! Registrar e tentar bater o recorde mensalmente.","Potência de pernas com métrica de atleta."],
+["Passe e Recepção com Uma Mão","grossa","1 bola média","Trocar passes recebendo com UMA mão só (amortecendo contra o corpo), alternando direita e esquerda. 20 recepções de cada.","Recepção avançada e confiança com a bola."],
+["Mobilidade de Ombros com Cabo de Vassoura","postura","1 cabo de vassoura","Segurando o cabo com as mãos bem afastadas, levar por cima da cabeça até as costas e voltar, braços esticados. 10 passagens lentas.","Ombros móveis e abertos, antídoto da postura curvada."],
+["Drible Baixo de Basquete","grossa","1 bola que quica","Quicar a bola bem baixinho (altura do joelho), corpo agachado, olhando para FRENTE e não para a bola. 30 segundos com cada mão.","Controle de drible sem olhar — fundamento de elite."],
+["Nós Náuticos","fina","1 corda","Aprender 3 nós de verdade: volta do fiel, lais de guia e nó em oito (tutoriais fáceis de encontrar). Testar a resistência de cada um puxando.","Destreza fina funcional com aplicação real."],
+["Escada de Agilidade: Velocidade Máxima","grossa","Fita no chão (8 quadrados)","Os padrões já conhecidos, agora cronometrados: 5 passagens de cada padrão buscando o menor tempo sem errar nenhum quadrado.","Pés rápidos sob pressão de tempo."],
+["Elevação de Panturrilha no Degrau","forca","Degrau da escada","Na beirada do degrau (calcanhares para fora), subir na ponta dos pés e descer devagar abaixo da linha do degrau. 15 repetições.","Panturrilhas e tornozelos fortes para saltos e corrida."],
+["Avaliação Postural no Espelho","postura","Espelho grande","Juntos, observem no espelho: orelhas sobre os ombros? Ombros nivelados? Depois pratiquem a correção: crescer 2 cm imaginários pelo topo da cabeça.","Autoconsciência postural que ela corrige sozinha."],
+["Recorte de Precisão Milimétrica","fina","Papel quadriculado + tesoura","Recortar exatamente sobre as linhas do papel quadriculado: um quadrado 5x5, uma escada, um zigue-zague seguindo os quadradinhos.","Precisão máxima de tesoura com referência métrica."],
+["Ponte de Glúteos Unilateral","forca","Tapete","Ponte com uma perna estendida ao alto: subir e descer o quadril 8 vezes de cada lado sem tocar o bumbum no chão entre as repetições.","Força unilateral de glúteos e estabilidade pélvica."]
+],
+int:[
+["Treino Intervalado 30/30","grossa","Cronômetro","6 rodadas: 30 segundos fortes (polichinelos, corrida no lugar ou escalador) + 30 segundos de caminhada. Ensine a sentir o coração acelerar e acalmar.","Condicionamento intervalado e percepção de esforço."],
+["Flexão Diamante de Joelhos","forca","Tapete","Flexão com as mãos juntas formando um diamante sob o peito, joelhos apoiados. 8 repetições encostando o peito nas mãos.","Tríceps e peito com ênfase diferente."],
+["Equilíbrio Y","equilibrio","3 fitas no chão formando um Y","Em um pé no centro do Y, alcançar com o outro pé o mais longe possível em cada direção das fitas, sem apoiar. 3 voltas completas por perna.","Teste funcional usado por fisioterapeutas esportivos."],
+["Malabarismo 3 Bolas: Cascata","fina","3 bolinhas","Treino estruturado: semana 1, três lançamentos e deixa cair; semana 2, três lançamentos e pega uma; semana 3, ciclo completo. 10 minutos diários.","A façanha da coordenação — dá para dominar nessa idade!"],
+["Pistol Squat com Menos Apoio","forca","Apoio leve (ponta dos dedos na parede)","O agachamento de uma perna, agora só com a ponta dos dedos na parede como segurança. 4 repetições controladas por perna.","Quase lá: força unilateral quase completa."],
+["Corda: Sequência Coreografada","grossa","Corda de pular","Criar uma sequência própria: 10 básicos + 5 corridinha + 3 cruzados + final com dupla passagem. Ensaiar até apresentar para a família!","Combinações rítmicas com criação própria."],
+["Prancha Lateral com Rotação","forca","Tapete","Na prancha lateral, passar o braço de cima por baixo do corpo (rotação) e abrir de volta ao teto. 8 rotações de cada lado.","Core rotacional — o movimento dos esportes de raquete."],
+["Desenho em Perspectiva Simples","fina","Papel, lápis e régua","Ensine o ponto de fuga: desenhar uma estrada que some no horizonte, com postes diminuindo. Linhas firmes com e sem régua.","Traço técnico com raciocínio espacial."],
+["Salto em Profundidade e Reação","grossa","Degrau baixo firme","Descer do degrau (não pular alto — apenas cair) e, ao tocar o chão, explodir imediatamente num salto para frente. 6 repetições com pausa.","Reatividade e força elástica — treino pliométrico."],
+["Tênis de Mesa Improvisado","grossa","Mesa, livros como rede, tampas de panela ou livros finos como raquete + bolinha leve","Montem a mesa de ping-pong caseira e joguem valendo pontos. Regras simples: 1 quique de cada lado.","Reflexos, precisão e leitura de trajetória."],
+["Caminhada do Fazendeiro Assimétrica","forca","1 garrafa cheia (só de um lado)","Carregar peso APENAS numa mão, andando 15 metros com o corpo perfeitamente reto (sem inclinar!), depois trocar. O core trabalha em silêncio.","Core anti-inclinação e postura sob carga desigual."],
+["Costura Básica de Verdade","fina","Agulha grande, linha e retalho de pano (supervisão)","Ensine o ponto alinhavo num retalho: enfiar a linha, dar o nó e costurar uma linha reta. Projeto: um saquinho simples.","Habilidade fina real com resultado útil."],
+["Equilíbrio em Superfície Instável + Agachamento","equilibrio","Almofada firme grande","Em pé na almofada com os DOIS pés, agachar e levantar 8 vezes mantendo o controle total, sem sair da almofada.","Estabilidade dinâmica de tornozelos e joelhos."],
+["Sprint com Reação Sonora","grossa","Espaço de 15 metros","De costas para a direção da corrida, a criança dispara ao ouvir sua palma — mas só na TERCEIRA palma (as duas primeiras são blefe!).","Reação seletiva e explosão sob incerteza."],
+["Superman com Puxada","postura","Tapete","Na posição de superman, fazer o movimento de puxar uma barra invisível: braços à frente esticados, puxar cotovelos para trás juntando as escápulas. 12 puxadas.","Costas superiores fortes — postura de ombros abertos."],
+["Aviões de Elite","fina","Papel + tutoriais de dobra","Dobrar 2 modelos avançados de avião de papel (planador e dardo de precisão) com vincos usando régua. Testar qual voa mais longe e discutir o porquê.","Dobras complexas de múltiplas etapas."],
+["Circuito de Bola: 4 Estações","grossa","1 bola","4 estações de 30 segundos: drible baixo, passe na parede, embaixadinhas com quique e condução em zigue-zague. 2 voltas completas cronometradas.","Repertório completo de habilidades com bola."],
+["Handstand com Barriga na Parede","forca","Parede + tapete","Subir de costas andando os pés pela parede até quase a vertical (barriga voltada para a parede), segurar 10 segundos, descer com controle.","Força invertida real com alinhamento."],
+["Slalom em Velocidade","grossa","6 garrafas em linha","Zigue-zague correndo entre as garrafas em velocidade máxima, ida e volta, cronometrado. Derrubou? +2 segundos de punição no tempo!","Agilidade máxima com precisão sob velocidade."],
+["Caligrafia Invisível de Memória","fina","Papel e lápis","Escrever uma palavra de olhos FECHADOS mantendo tamanho e alinhamento. Abrir os olhos e comparar. O cérebro escreve sem ver?","Memória motora pura da escrita."]
+],
+av:[
+["Planejar o Próprio Treino da Semana","grossa","Papel e caneta","O desafio da autonomia: a criança monta o próprio treino semanal escolhendo 2 atividades de cada categoria deste guia, escreve o plano e cumpre. Você é só o assistente!","Autonomia, planejamento e responsabilidade física."],
+["Flexão Completa: Série de 10","forca","Tapete","A meta de ouro: 10 flexões completas seguidas com corpo reto e peito ao chão. Se ainda não chegou lá, treinos de 3 séries com o máximo possível, dia sim, dia não.","Marco de força superior consolidado."],
+["Equilíbrio de Prancha de Rodas (Assistido)","equilibrio","Skate ou prancha sobre rolo de toalha grossa (com apoio e proteção)","Com você segurando as mãos dela o tempo todo, equilibrar em cima do skate travado ou prancha instável por 15 segundos.","Equilíbrio de reação em instabilidade real."],
+["Malabarismo 3 Bolas: 10 Ciclos","fina","3 bolinhas","A consagração: 10 ciclos completos da cascata sem deixar cair. Filme o momento — é uma habilidade para a vida inteira!","Maestria bilateral que pouquíssimos adultos têm."],
+["Pistol Squat Livre","forca","Espaço livre","O agachamento de uma perna sem NENHUM apoio: braços à frente como contrapeso, descer controlado e subir. 3 repetições limpas de cada perna.","Força unilateral de elite."],
+["Dupla Passagem Consecutiva","grossa","Corda de pular","O desafio final da corda: 3 duplas passagens SEGUIDAS (a corda passa 2x por salto, três saltos consecutivos).","Potência, timing e frequência de mãos no limite."],
+["Parada de Mão Assistida","forca","Parede + tapete + supervisão direta","De frente para a parede, chutar uma perna e depois a outra até os calcanhares tocarem a parede, braços esticados e firmes. Segurar 5 a 10 segundos. Sempre com você ao lado.","O movimento invertido completo com segurança."],
+["Miniatura e Maquete","fina","Papelão, cola, tesoura, palitos","Projeto de uma semana: construir a maquete do próprio quarto em papelão, com móveis em miniatura. Medir, cortar, vincar e montar.","Projeto fino completo: planejamento + execução de precisão."],
+["Muscle Endurance: Teste dos 4 Movimentos","forca","Tapete + cronômetro","Teste trimestral: máximo de flexões em 1 minuto, agachamentos em 1 minuto, prancha máxima e salto vertical. Registrar tudo numa tabela de evolução.","Avaliação física completa com dados reais."],
+["Jogo de Reflexo com 2 Bolas","grossa","2 bolas","Frente a frente a 3 metros: cada um com uma bola, lançam AO MESMO TEMPO (uma por cima, outra quicada) e cada um pega a bola do outro. Sincronia total!","Reflexo, comunicação e processamento duplo."],
+["Slackline ou Corda Elevada (Supervisão)","equilibrio","Fita de slackline baixa ou tábua firme entre apoios baixos","Se houver praça com slackline ou como montar uma tábua elevada a 20 cm: atravessar com braços abertos, com você ao lado. O teste supremo do equilíbrio.","Equilíbrio dinâmico em instabilidade real elevada."],
+["Caligrafia Espelhada","fina","Papel e lápis","Escrever o próprio nome normalmente com a mão dominante e, ao mesmo tempo, espelhado com a outra mão. Leonardo da Vinci fazia isso!","Coordenação bilateral independente extrema."],
+["Ponte Completa com Empurrada","forca","Tapete","A ponte completa (arco), agora empurrando o chão até os braços esticarem totalmente, aproximando o peito da parede imaginária. 3 subidas de 5 segundos.","Extensão total de corpo com força de ombros."],
+["Circuito Esportivo Cruzado","grossa","Bola, corda, fita e cronômetro","O tetatlo caseiro: 20 pulos de corda + 10 embaixadinhas (com quique) + slalom de drible + 10 arremessos ao alvo. Somar pontos e competir com o próprio recorde.","Transferência de habilidades entre esportes."],
+["Ioga: Sequência de 8 Poses de Memória","postura","Tapete","Montar e DECORAR uma sequência de 8 poses (montanha, guerreiros, árvore, triângulo, cachorro olhando para baixo, prancha, cobra, criança), executando com respiração, sem consultar.","Memória motora, mobilidade e domínio postural."],
+["Salto com Giro de 360°","grossa","Espaço livre e tapete","Progressão segura: dominar o giro de 180°, depois 270°, e enfim o salto com giro completo de 360°, caindo equilibrado no mesmo lugar.","Consciência aérea e controle rotacional máximo."],
+["Torre de Cartas de 4 Andares","fina","2 baralhos","O projeto de paciência: uma torre de cartas de 4 andares. Respiração controlada, pulso firme, estratégia de base larga. Fotografe a obra!","Micro-controle motor e regulação emocional."],
+["Corrida de 2 km Completa","grossa","Praça ou pista + cronômetro","O desafio de resistência: completar 2 km correndo (pode intercalar caminhada se precisar). Registrar o tempo e melhorar ao longo do mês.","Resistência cardiovascular de longa duração."],
+["Primeiros Socorros das Mãos: Curativo","fina","Atadura ou pano + esparadrapo","Habilidade fina que salva: aprender a enrolar uma atadura no punho de outra pessoa, com firmeza uniforme, e finalizar com o esparadrapo bem colocado.","Destreza fina aplicada ao cuidado real."],
+["A Graduação: Desafio dos 5 Mestres","equilibrio","Todos os materiais do guia","A prova final do guia: 10 flexões + 10 ciclos de malabarismo (ou 20 trocas de 2 bolas) + travessia de equilíbrio de costas + 3 duplas passagens de corda + 2 km de corrida. Concluiu? Imprima um certificado e façam uma cerimônia de formatura! 🎓","Celebra a jornada completa de desenvolvimento corporal."]
+]};
+</script>
+
+<script>
+/* ===== RENDERIZAÇÃO ===== */
+let curAge=null,curLvl="ini",curCat="all";
+let doneSet={};
+try{doneSet=JSON.parse(localStorage.getItem("gcm_done")||"{}")}catch(e){doneSet={}}
+function saveDone(){try{localStorage.setItem("gcm_done",JSON.stringify(doneSet))}catch(e){}}
+
+function buildHome(){
+  const g=document.getElementById("ageGrid");
+  let total=0,html="";
+  for(const k in AGES){
+    const a=AGES[k];
+    const n=["ini","int","av"].reduce((s,l)=>s+(DATA[k]&&DATA[k][l]?DATA[k][l].length:0),0);
+    total+=n;
+    html+=`<button class="age-btn" onclick="openAge('${k}')">
+      <span class="age-ico c-${a.cls}">${a.e}</span>
+      <span class="age-info"><h3>${a.t}</h3><p>${a.sub}</p></span>
+      <span class="age-n b-${a.cls}">${n} atividades</span>
+      <span class="age-arrow">›</span></button>`;
+  }
+  g.innerHTML=html;
+  document.getElementById("totalCount").textContent="+"+total;
+}
+
+function openAge(k){
+  curAge=k;curLvl="ini";curCat="all";
+  const a=AGES[k];
+  document.body.classList.add("in-app");
+  document.getElementById("appTag").textContent=a.e+" Faixa "+a.t;
+  document.getElementById("appTag").className="tag b-"+a.cls;
+  document.getElementById("appTitle").textContent="Atividades para "+a.t;
+  document.getElementById("appSub").textContent=a.sub+". Escolha o nível e a categoria abaixo 👇";
+  renderTabs();renderCats();renderList();
+  window.scrollTo({top:0});
+}
+function goHome(){document.body.classList.remove("in-app");window.scrollTo({top:0})}
+
+function renderTabs(){
+  document.getElementById("lvlTabs").innerHTML=LVLS.map(l=>
+    `<button class="lvl-tab ${curLvl===l[0]?"on":""}" onclick="setLvl('${l[0]}')">${l[1]}<small>${l[2]}</small></button>`).join("");
+}
+function setLvl(l){curLvl=l;renderTabs();renderList();}
+function renderCats(){
+  let h=`<button class="cat-chip ${curCat==="all"?"on":""}" onclick="setCat('all')">🌈 Todas</button>`;
+  for(const c in CATS)h+=`<button class="cat-chip ${curCat===c?"on":""}" onclick="setCat('${c}')">${CATS[c].e} ${CATS[c].n}</button>`;
+  document.getElementById("catRow").innerHTML=h;
+}
+function setCat(c){curCat=c;renderCats();renderList();}
+
+function renderList(){
+  const arr=(DATA[curAge]&&DATA[curAge][curLvl])?DATA[curAge][curLvl]:[];
+  const list=document.getElementById("actList");
+  let shown=0,done=0,html="";
+  arr.forEach((x,i)=>{
+    const id=curAge+"_"+curLvl+"_"+i;
+    const isDone=!!doneSet[id];
+    if(isDone)done++;
+    if(curCat!=="all"&&x[1]!==curCat)return;
+    shown++;
+    html+=`<div class="act ${isDone?"done":""}" id="c_${id}">
+      <button class="act-head" onclick="toggleAct('c_${id}')">
+        <span class="act-num">${isDone?"✓":String(i+1).padStart(2,"0")}</span>
+        <span class="act-tit"><h4>${x[0]}</h4>
+          <span class="act-meta"><span class="mini m-${x[1]}">${CATS[x[1]].e} ${CATS[x[1]].n}</span></span>
+        </span>
+        <span class="act-chevron">›</span>
+      </button>
+      <div class="act-body">
+        <div class="act-sec"><h5>📦 O que você precisa</h5><p>${x[2]}</p></div>
+        <div class="act-sec"><h5>👣 Como fazer</h5><p>${x[3]}</p></div>
+        <div class="act-sec"><h5>🌟 O que desenvolve</h5><p>${x[4]}</p></div>
+        <button class="act-done" onclick="toggleDone('${id}')">${isDone?"✅ Atividade concluída!":"⬜ Marcar como concluída"}</button>
+      </div>
+    </div>`;
+  });
+  list.innerHTML=shown?html:`<div class="empty">Nenhuma atividade nesta combinação de filtros 🙈<br>Toque em “🌈 Todas” para ver tudo.</div>`;
+  document.getElementById("listCount").innerHTML=`Mostrando <b>${shown}</b> de ${arr.length} atividades`;
+  document.getElementById("doneCount").textContent=done;
+}
+function toggleAct(id){document.getElementById(id).classList.toggle("open")}
+function toggleDone(id){
+  if(doneSet[id])delete doneSet[id];else doneSet[id]=1;
+  saveDone();
+  const openBefore=document.getElementById("c_"+id).classList.contains("open");
+  renderList();
+  if(openBefore){const el=document.getElementById("c_"+id);if(el)el.classList.add("open");}
+}
+buildHome();
+</script>
+</body>
+</html>
